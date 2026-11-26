@@ -258,10 +258,12 @@
   year: 2020
   paper: https://openaccess.thecvf.com/content_CVPR_2020/html/Liu_Joint_Demosaicing_and_Denoising_With_Self_Guidance_CVPR_2020_paper.html
   code: https://github.com/laulampaul/sgnet
-  status: coming-soon
+  status: code
   tldr: To exploit Bayer's denser green sampling, first estimates green and uses it to guide missing-color recovery;
     density-map guidance handles varying spatial frequencies and extends joint restoration to super-resolution.
-  note: The repo README contains only a TODO; code not released
+  note: Model and train/test scripts are public; DF2K trained models and some losses remain TODO. No pretrained
+    checkpoint link found.
+  framework: PyTorch
 - name: Deep Demosaicing for Edge
   title: Deep Demosaicing for Edge Implementation
   venue: ICIAR

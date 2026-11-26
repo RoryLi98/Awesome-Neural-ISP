@@ -88,6 +88,21 @@ categories:
     description: 无损或有损 RAW 编码、JPEG 加学习式元数据的重建，以及渲染与压缩联合优化。以码率、存储或熵编码为核心，区别于一般逆向 ISP。
     intro: 无损或有损 RAW 编码、JPEG 加学习式元数据的重建，以及渲染与压缩联合优化。
 datasets:
+  Bricker:
+    source: Bricker to BRACE
+    capture: 五帧包围曝光 RAW 序列与真值，包含合成及真实闪烁条纹
+    size: 合成：1,000 训练 / 100 测试；真实：250 训练 / 40 测试
+    use: 多曝光 RAW 闪烁条纹去除；公开数据与论文版本不同
+  LC-ISP:
+    source: LC-ISP 基准
+    capture: 对齐的实时预览与拍摄数据流：RAW、ProRAW、预览及参考图像
+    size: 48,546 训练 / 5,400 验证样本（修订后的公开划分）
+    use: RAW 到 sRGB 与中间结果监督；作者提供百度下载，提取码 j4g6
+  RAWPrism:
+    source: RAWPrism
+    capture: 实拍多曝光与多焦点 RAW；由 FMB 衍生、以 ReRAW 重建可见光 RAW 的红外配对
+    size: 422 个多曝光场景；150 组多焦点配对；1,500 个红外–可见光样本
+    use: 统一 RAW 融合；作者提供百度下载，提取码 zdpb；遵循 FMB 署名及渲染协议
   ZRR (Zurich RAW to RGB):
     source: PyNET
     capture: 华为 P20（Sony IMX380）RAW 与佳能 5D Mark IV sRGB 配对

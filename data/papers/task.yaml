@@ -1,3 +1,23 @@
+- name: Dem2TA
+  title: 'Dem2TA: Beyond Pixels, Towards Perception'
+  venue: arXiv
+  year: 2026
+  paper: https://arxiv.org/abs/2611.27209
+  status: no-code
+  tldr: To integrate demosaicing into downstream perception, jointly adapts a pretrained reconstruction frontend
+    and task network with fidelity supervision and semantic/task representation alignment; then freezes reconstruction
+    and learns local ISP rendering for RAW detection and box-prompted segmentation.
+  note: The paper links cipi666/Dem2TA, which returned 404 when checked on 2026-11-26; no public implementation
+    was verified.
+- name: ILLRAW
+  title: 'ILLRAW: Illumination-Aware RAW Object Detection'
+  venue: ACCV
+  year: 2026
+  paper: https://arxiv.org/abs/2611.02995
+  status: no-code
+  tldr: To preserve linear sensor cues for detection, learns RAW features directly through a lightweight input adapter;
+    an illumination mask and Bayer-channel-sensitive embeddings are combined by illumination attention fusion, with
+    evaluation on AODRaw, LOD and PascalRAW under varied exposure.
 - name: Beyond Bayer
   title: 'Beyond Bayer: Task-Optimal Sensor Co-Design for Robust Autonomous-Driving Segmentation'
   venue: arXiv

@@ -1,3 +1,20 @@
+- name: CRAW
+  title: Edge-Efficient Joint RAW Image Compression and Restoration for Smart Wearable Devices
+  venue: arXiv
+  year: 2026
+  paper: https://arxiv.org/abs/2611.24805
+  status: weights
+  tldr: To reduce wearable-camera compute and transmission costs without spending bits on sensor noise, jointly
+    trains a lightweight RAW encoder and a larger backend decoder for compression, denoising and demosaicing; distills
+    a smaller sender and evaluates reconstruction, bitrate and device latency.
+  code: https://github.com/coolsyn2000/CRAW
+  weights:
+  - label: Ours-S FP16 (Google Drive)
+    url: https://drive.google.com/file/d/1_e8Oi28LN9lqUwekWumcBm2Enlu7yIeh/view?usp=sharing
+  - label: Ours-M FP16 (Google Drive)
+    url: https://drive.google.com/file/d/1opwk4OF1jhN2cFblA17XmkFczdeJLh1O/view?usp=sharing
+  framework: PyTorch
+  note: Inference-only FP16 weights; each bitstream requires the matching Ours-S or Ours-M decoder checkpoint.
 - name: Real-World Camera Pipeline
   title: An End-to-End Real-World Camera Imaging Pipeline
   venue: ACM MM

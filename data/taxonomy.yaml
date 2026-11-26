@@ -1,0 +1,20 @@
+# Independent, source-backed editorial annotations. Missing values mean not reviewed.
+types:
+  method: {en: Method, zh-CN: 方法}
+  dataset: {en: Dataset, zh-CN: 数据集}
+  benchmark: {en: Benchmark, zh-CN: 基准}
+  challenge: {en: Challenge report, zh-CN: 挑战报告}
+  survey: {en: Survey / review, zh-CN: 综述}
+  evaluation: {en: Evaluation / imaging study, zh-CN: 评测 / 成像研究}
+subtopics:
+  burst-sr: {en: Burst super-resolution, zh-CN: 连拍超分}
+  burst-denoise: {en: Burst denoising, zh-CN: 连拍去噪}
+  multi-exposure-hdr: {en: Multi-exposure HDR, zh-CN: 多曝光 HDR}
+  single-shot-hdr: {en: Single-shot HDR, zh-CN: 单次曝光 HDR}
+  raw-fusion: {en: Multi-source RAW fusion, zh-CN: 多源 RAW 融合}
+  illuminant-estimation: {en: Illuminant estimation, zh-CN: 光源估计}
+  mixed-light: {en: Mixed-illuminant correction, zh-CN: 多光源校正}
+  wb-editing: {en: Post-capture white-balance editing, zh-CN: 拍摄后白平衡编辑}
+  task-isp: {en: Task-driven ISP, zh-CN: 任务驱动 ISP}
+  direct-raw: {en: Direct RAW features, zh-CN: 直接 RAW 特征}
+  sensor-design: {en: Sensor / perception co-design, zh-CN: 传感器与感知协同设计}

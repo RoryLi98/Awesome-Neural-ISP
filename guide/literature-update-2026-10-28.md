@@ -2,6 +2,8 @@
 
 [English index](../README.md) · [中文目录](../README.zh-CN.md)
 
+Latest refresh / 最近更新：**2026-11-26** — [new papers, code, weights and datasets / 新论文、代码、权重与数据集](literature-update-2026-11-26.md).
+
 Later revision / 后续修订：**2026-11-05** — [419 bilingual summaries, official titles and compact layout / 419 篇双语总结、正式标题与紧凑排版](summary-revision-2026-11-05.md). One additional official code repository was verified; the current public-code count is **206**. / 新核实一项官方代码，当前公开代码总数为 **206**。
 
 This refresh adds **4 papers**, moves **9 existing entries** without duplication, and corrects publication metadata.

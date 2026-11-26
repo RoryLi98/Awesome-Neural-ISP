@@ -3344,6 +3344,8 @@ Short/Long Raw Pairs:
     \      archivePrefix={arXiv},\n      primaryClass={eess.IV},\n      url={https://arxiv.org/abs/2007.00199}, \n}"
   bibtex_source: https://arxiv.org/bibtex/2007.00199
 BRACE:
+  datasets:
+  - Bricker
   bibtex: "@misc{zhou2026brickerbracebracketexposure,\n      title={Bricker to BRACE: A Bracket Exposure RAW Dataset\
     \ and Restoration Model for Flicker-Banding}, \n      author={Zihan Zhou and Libo Zhu and Jue Gong and Zhiyi Zhou\
     \ and Jiezhang Cao and Yong Guo and Yulun Zhang},\n      year={2026},\n      eprint={2606.29845},\n      archivePrefix={arXiv},\n\
@@ -3710,3 +3712,88 @@ FreqAdapt:
     zh-CN: 为人眼观感优化的 ISP 不一定保留目标检测需要的信息，弱光或恶劣天气下尤其明显。FreqAdapt 联合编码傅里叶幅度、相位及 RAW 空间特征，预测面向检测任务的 ISP 参数，并根据操作性质分配到适合的处理域；随后通过可学习的频率感知融合汇合增强特征。贡献是可接入现有检测器的轻量
       RAW 增强模块，让成像调整服务于识别目标，同时保留一定物理可解释性。
   summary_source: https://arxiv.org/abs/2608.03385
+RAWPrism:
+  signal:
+  - burst
+  evidence:
+    burst: To unify exposure, focus and infrared-visible fusion before ISP rendering, combines CFA-aware representations,
+      task-conditioned source gating and a shared backbone; contributes captured multi-exposure/multi-focus pairs
+      and reconstructed visible-RAW infrared pairs with task-specific evaluation protocols.
+  datasets:
+  - RAWPrism
+  bibtex: "@misc{rawprism2026,\n  title={RAWPrism: A Three-Task Dataset and a Unified Model for RAW-Domain Image\
+    \ Fusion},\n  author={Tianyi Hu and Yangdong Li and Shuyan Liu and Zihan Cao and Jingze Liang and Shaojie Wu\
+    \ and Chenyang Feng and Jincheng Di and Weijie Xiao and Liangjian Deng},\n  year={2026},\n  eprint={2611.34359},\n\
+    \  archivePrefix={arXiv},\n  url={https://arxiv.org/abs/2611.34359}\n}"
+  bibtex_source: https://arxiv.org/abs/2611.34359
+Dem2TA:
+  bibtex: "@misc{dem2ta2026,\n  title={Dem2TA: Beyond Pixels, Towards Perception},\n  author={Ping Chen and Zhongwei\
+    \ Lin and Xiang He and Xiangming Wang and Kai Zhang and Jiezhang Cao and Yongyong Chen and Jingyong Su and Jie\
+    \ Liu and Haijin Zeng},\n  year={2026},\n  eprint={2611.27209},\n  archivePrefix={arXiv},\n  url={https://arxiv.org/abs/2611.27209}\n\
+    }"
+  bibtex_source: https://arxiv.org/abs/2611.27209
+LG-FiLM:
+  signal:
+  - raw-rgb
+  evidence:
+    raw-rgb: To adapt RAW rendering to scene-dependent denoising, color and tone requirements, inserts a small mixture
+      of affine experts at a shared encoder-decoder bottleneck; local neighborhoods and a global scene descriptor
+      predict expert scales, shifts and mixing weights without separate reconstruction pathways.
+  bibtex: "@misc{lgfilm2026,\n  title={LG-FiLM: Local-Global Mixture-of-Experts Modulation for RAW-to-RGB Reconstruction},\n\
+    \  author={Fei Li and Xilei Cao and Shichang Zhai and Kun Zhan},\n  year={2026},\n  eprint={2611.25639},\n \
+    \ archivePrefix={arXiv},\n  url={https://arxiv.org/abs/2611.25639}\n}"
+  bibtex_source: https://arxiv.org/abs/2611.25639
+CRAW:
+  signal:
+  - raw-rgb
+  evidence:
+    raw-rgb: To reduce wearable-camera compute and transmission costs without spending bits on sensor noise, jointly
+      trains a lightweight RAW encoder and a larger backend decoder for compression, denoising and demosaicing;
+      distills a smaller sender and evaluates reconstruction, bitrate and device latency.
+  collections:
+  - mobile
+  bibtex: "@misc{craw2026,\n  title={Edge-Efficient Joint RAW Image Compression and Restoration for Smart Wearable\
+    \ Devices},\n  author={Yunong Sun and Sicheng Chen and Fei Xia},\n  year={2026},\n  eprint={2611.24805},\n \
+    \ archivePrefix={arXiv},\n  url={https://arxiv.org/abs/2611.24805}\n}"
+  bibtex_source: https://arxiv.org/abs/2611.24805
+Classical Bayer Demosaicing Analysis:
+  bibtex: "@misc{classicalbayerdemosaicinganalysis2026,\n  title={When Is the Expensive Method Worth It? A Content-Driven\
+    \ Analysis of Classical Bayer Demosaicing},\n  author={Taranum Wasu and Harsh Kashyap and HS Pannu},\n  year={2026},\n\
+    \  eprint={2611.20854},\n  archivePrefix={arXiv},\n  url={https://arxiv.org/abs/2611.20854}\n}"
+  bibtex_source: https://arxiv.org/abs/2611.20854
+LC-ISP:
+  signal:
+  - raw-rgb
+  evidence:
+    raw-rgb: To avoid cross-camera misalignment in paired ISP training, builds 53.9k aligned groups from live and
+      capture streams, including intermediate renderings for modular supervision; a two-stage restoration/enhancement
+      baseline evaluates how these targets support compact RAW-to-sRGB reconstruction across varied scenes.
+  datasets:
+  - LC-ISP
+  bibtex: "@misc{lcisp2026,\n  title={LC-ISP Benchmark: Learning Advanced ISP with Live and Capture Streams},\n\
+    \  author={Kai Chen and Junyu Lou and Jinhua Zhang and Weiyi You and Shuhang Gu},\n  year={2026},\n  eprint={2611.19284},\n\
+    \  archivePrefix={arXiv},\n  url={https://arxiv.org/abs/2611.19284}\n}"
+  bibtex_source: https://arxiv.org/abs/2611.19284
+MAI 2026 Mobile GPU ISP:
+  signal:
+  - raw-rgb
+  evidence:
+    raw-rgb: To benchmark deployable RAW-to-RGB models, compares challenge submissions trained on Fujifilm UltraISP
+      and measures runtime on Snapdragon 8 Elite Gen 5 and Dimensity 9500 GPUs; documents model designs and the
+      challenge-specific image-quality and latency protocol.
+  datasets:
+  - Fujifilm UltraISP
+  collections:
+  - mobile
+  bibtex: "@misc{mai2026mobilegpuisp2026,\n  title={Learned Smartphone ISP on Mobile GPUs: Mobile AI 2026 Challenge\
+    \ Report},\n  author={Andrey Ignatov and Georgy Perevozchikov and Radu Timofte and Yuhong He and Yuxuan Qiu\
+    \ and Tianyu Hao and Ruoqi Li and Yueqi Yang and Chaoyu Feng and Dongqing Zou and Lei Lei and Na Jiang and Yongrui\
+    \ Zhang and Hailong Yan and Xiangtao Zhang and Ao Li and Le Zhang and Andrei Arhire and Jing Fang and XingLin\
+    \ Xie and YiChen Lu and Haibo Xu},\n  year={2026},\n  eprint={2611.05008},\n  archivePrefix={arXiv},\n  url={https://arxiv.org/abs/2611.05008}\n\
+    }"
+  bibtex_source: https://arxiv.org/abs/2611.05008
+ILLRAW:
+  bibtex: "@misc{illraw2026,\n  title={ILLRAW: Illumination-Aware RAW Object Detection},\n  author={Xinzhe Wang\
+    \ and Xiao Liang and Xiaoli Zhang and Kang Ma},\n  year={2026},\n  eprint={2611.02995},\n  archivePrefix={arXiv},\n\
+    \  url={https://arxiv.org/abs/2611.02995}\n}"
+  bibtex_source: https://arxiv.org/abs/2611.02995

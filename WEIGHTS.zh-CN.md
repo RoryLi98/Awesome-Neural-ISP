@@ -4,7 +4,7 @@
 
 [English](WEIGHTS.md) · [中文论文目录](README.zh-CN.md)
 
-收录提供预训练权重的 **133 篇论文**，按主题归类。链接来自官方仓库，最近一次全面核验日期为 2026-10-11；新增与修订项的检查时间见备注或[更新记录](guide/literature-update-2026-10-28.md)。包含明确标识的第三方权重，当前有 1 篇。权重文件未下载或运行。
+收录提供预训练权重的 **136 篇论文**，按主题归类。链接来自官方仓库，最近一次全面核验日期为 2026-10-11；新增与修订项的检查时间见备注或[更新记录](guide/literature-update-2026-11-26.md)。包含明确标识的第三方权重，当前有 1 篇。权重文件未下载或运行。
 
 ## 端到端 RAW→sRGB
 
@@ -90,6 +90,8 @@
 
 | 模型 | 发表信息 | 权重 | 代码 | 框架 |
 |:--|:--|:--|:--|:--|
+| **[RAWPrism: A Three-Task Dataset and a Unified Model for RAW-Domain Image Fusion](https://arxiv.org/abs/2611.34359)**<br><sub>RAWPrism：三任务 RAW 域图像融合数据集与统一模型</sub><br><sub>需用所附脚本合并 v10_best.pt 与 ivif_branch_delta.pt，得到最终检查点；IVIF 参考渲染差异可能影响复现分数。</sub> | arXiv 2026 | [最终检查点组件（GitHub Release）](https://github.com/TianYi-Hu-AIer/rawprism-code/releases/tag/v1.0-weights) | [代码](https://github.com/TianYi-Hu-AIer/rawprism-code)<br><sub>PyTorch</sub> | PyTorch |
+| **[Bricker to BRACE: A Bracket Exposure RAW Dataset and Restoration Model for Flicker-Banding](https://arxiv.org/abs/2606.29845)**<br><sub>从 Bricker 到 BRACE：针对闪烁条纹的包围曝光 RAW 数据集与复原模型</sub><br><sub>代码、模型检查点和 Bricker 数据均已发布；公开数据与论文版本有差异，复现分数可能变化。</sub> | NeurIPS 2026 | [Bricker-Syn / Bricker-Real 模型（Hugging Face）](https://huggingface.co/ZZH-qwq/BRACE/tree/main) | [代码](https://github.com/ZZH-qwq/BRACE)<br><sub>PyTorch</sub> | PyTorch |
 | **[Dynamic Exposure Burst Image Restoration](https://arxiv.org/abs/2603.21784)**<br><sub>动态曝光连拍图像复原</sub> | CVPR 2026 | [官方权重（Google Drive）](https://drive.google.com/drive/folders/13MfH52gQVCwDvasXscaVnv6zUwokCBJe) | [代码](https://github.com/woo525/DEBIR)<br><sub>PyTorch</sub> | PyTorch |
 | **[BurstM: Deep Burst Multi-scale SR using Fourier Space with Optical Flow](https://arxiv.org/abs/2409.15384)**<br><sub>BurstM：结合光流与傅里叶空间的深度连拍多尺度超分辨率</sub> | ECCV 2024 | [SyntheticBurst 模型（Google Drive）](https://drive.google.com/file/d/1XzBOV_F2un0nBWBdCCQCmDzvXlmee-cO/view?usp=sharing)<br>[BurstSR 模型（Google Drive）](https://drive.google.com/file/d/1id83q_IOF7qawO5_4WJ4ZGOFvxkcwbFw/view?usp=sharing) | [代码](https://github.com/Egkang-Luis/BurstM)<br><sub>PyTorch</sub> | PyTorch |
 | **[Burstormer: Burst Image Restoration and Enhancement Transformer](https://arxiv.org/abs/2304.01194)**<br><sub>Burstormer：用于连拍图像复原与增强的 Transformer</sub><br><sub>其他任务的权重列在相应子目录的 README 中。</sub> | CVPR 2023 | [合成连拍超分辨率检查点（OneDrive）](https://mbzuaiac-my.sharepoint.com/:u:/g/personal/akshay_dudhane_mbzuai_ac_ae/ER8mPnjoSIZAnaKA8YyCeE8BA_uQr_73b5qRZx9sh9Rzvw?e=Sc4HFJ) | [代码](https://github.com/akshaydudhane16/Burstormer)<br><sub>PyTorch</sub> | PyTorch |
@@ -180,6 +182,7 @@
 |:--|:--|:--|:--|:--|
 | **[Raw-JPEG Adapter: Efficient Raw Image Compression with JPEG](https://arxiv.org/abs/2509.19624)**<br><sub>Raw-JPEG Adapter：利用 JPEG 高效压缩 RAW 图像</sub> | ECCV 2026 | [models/raw_jpeg_adapter_q_\*.pth（仓库内）](https://github.com/SamsungLabs/raw-jpeg-adapter/tree/main/models) | [代码](https://github.com/SamsungLabs/raw-jpeg-adapter)<br><sub>PyTorch</sub> | PyTorch |
 | **[RAWIC: Bit-Depth Adaptive Lossless Raw Image Compression](https://arxiv.org/abs/2603.28105)**<br><sub>RAWIC：位深自适应的无损 RAW 图像压缩</sub><br><sub>README 还列有百度网盘镜像。</sub> | ICME 2026 | [主模型与消融模型（北京大学网盘）](https://disk.pku.edu.cn/link/AACF89B6C4E991420B9FF93197230EA21D) | [代码](https://github.com/chunbaobao/RAWIC)<br><sub>PyTorch</sub> | PyTorch |
+| **[Edge-Efficient Joint RAW Image Compression and Restoration for Smart Wearable Devices](https://arxiv.org/abs/2611.24805)**<br><sub>面向智能可穿戴设备的边缘高效 RAW 图像联合压缩与复原</sub><br><sub>仅含推理所需 FP16 权重；每条码流必须配合对应的 Ours-S 或 Ours-M 解码器检查点。</sub> | arXiv 2026 | [Ours-S FP16 权重（Google Drive）](https://drive.google.com/file/d/1_e8Oi28LN9lqUwekWumcBm2Enlu7yIeh/view?usp=sharing)<br>[Ours-M FP16 权重（Google Drive）](https://drive.google.com/file/d/1opwk4OF1jhN2cFblA17XmkFczdeJLh1O/view?usp=sharing) | [代码](https://github.com/coolsyn2000/CRAW)<br><sub>PyTorch</sub> | PyTorch |
 | **[Raw Image Reconstruction with Learned Compact Metadata](https://openaccess.thecvf.com/content/CVPR2023/html/Wang_Raw_Image_Reconstruction_With_Learned_Compact_Metadata_CVPR_2023_paper.html)**<br><sub>利用学习型紧凑元数据重建 RAW 图像</sub> | CVPR 2023 | [索尼模型（Google Drive）](https://drive.google.com/file/d/19IFLxyreqNOWA573phNyvBUBwRwmXHtt/view?usp=sharing)<br>[三星模型（Google Drive）](https://drive.google.com/file/d/1xcEAgJztsI6QWaEpjqQzrYolKvHPzwZc/view?usp=sharing) | [代码](https://github.com/wyf0912/R2LCM)<br><sub>PyTorch</sub> | PyTorch |
 
 ## 面向机器视觉的 ISP

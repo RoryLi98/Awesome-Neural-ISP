@@ -2,6 +2,8 @@
 
 [English](CONTRIBUTING.md) · [返回中文目录](README.zh-CN.md)
 
+网页浏览维护另见[2026-11-26 修订说明](guide/browser-revision-2026-11-26.md)：任务导航、交叉专题和综合报告分组独立；`data/catalog.yaml` 记录有来源的首次发表、收录与资源更新日期，以及独立的文献类型、子方向标注。未知日期与标签留空，不由检查日期、迁移日期或方法昵称推断。类型及子方向词表位于 `data/taxonomy.yaml`，每条标注须提供 `classification_source` 与 `classification_evidence`。修改浏览逻辑后同时运行 `node --test scripts/check_site_logic.cjs`，并检查桌面／手机布局、语言切换、收藏与引用导出。
+
 感谢你帮助完善论文目录并维护有效链接。所有条目均保存在 [`data/`](data/) 下的 YAML 文件中；`README.md`、`README.zh-CN.md`、权重索引和 `docs/` 中的交互网页由这些数据生成，**请不要直接修改生成的文件**。
 
 ## 快速开始

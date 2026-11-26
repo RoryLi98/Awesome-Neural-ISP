@@ -40,7 +40,7 @@ def readme(d):
          '每篇文献仅归入一个任务主分类，可控与移动端 / 高效 ISP 作为跨任务专题；两个参赛实现合并于对应报告下，不重复计数。', '',
          f"代码与权重统计包含明确标识的第三方实现；当前权重索引中有 {s['third_party_weights']} 篇属于此情况。", '',
          f"文献更新：**{cfg.get('literature_updated', cfg['checked'])}**；最近一次全面代码与权重链接核验：**{cfg['checked']}**。"
-         '新增条目另行核验，详见[来源与更新记录](guide/literature-update-2026-10-28.md)。', '',
+         f"新增条目另行核验，详见[来源与更新记录]({cfg['literature_log']})。", '',
          f"摘要修订：**{cfg['summary_updated']}**；分类复核：**{cfg['taxonomy_updated']}**。"
          '详见[分类规则与完整审计](guide/classification-2026-11-05.zh-CN.md)和[摘要修订记录](guide/summary-revision-2026-11-05.md)。', '',
          '**表格说明。** 各分类内先列有权重的论文，再列仅有代码或未公开代码的论文；各组按年份降序排列。'
@@ -111,7 +111,7 @@ def readme(d):
           '[`data/i18n/`](data/i18n/)。中英文 README、权重索引与网页统一生成。条目格式、分类边界和维护方式见[贡献指南](CONTRIBUTING.zh-CN.md)。', '',
           '## 关于本目录', '', '**收集方式。** 初始目录筛选了 CVF Open Access 的 CVPR、ICCV、WACV 及 NTIRE、Mobile AI、MIPI、AIM 等工作坊，'
           '并参考 ECVA、NeurIPS、arXiv 关键词搜索与相关论文目录。此次更新复查近期 RAW/ISP 论文及官方代码仓库，'
-          '具体来源和变更见[更新记录](guide/literature-update-2026-10-28.md)。', '',
+          f"具体来源和变更见[更新记录]({cfg['literature_log']})。", '',
           f"**代码与权重。** 全面仓库核验日期为 {cfg['checked']}，新增或修订条目的核验日期在备注或更新记录中注明。"
           '权重链接及网盘提取码来自官方说明；未下载或运行检查点。托管文件可能变化，权重仍受各作者许可约束。', '',
           '**覆盖范围。** 本目录不是穷尽式综述；新近会议论文和仅在期刊发表的工作可能遗漏。通常不收录仅在 sRGB 上评测的通用复原骨干、'
@@ -124,7 +124,7 @@ def weights_md(d):
     from build import GENERATED, link, md, sort_papers, stats, weights_cell
     L = [GENERATED, '', '# 预训练权重索引', '', '[English](WEIGHTS.md) · [中文论文目录](README.zh-CN.md)', '',
          f"收录提供预训练权重的 **{stats(d)['weights']} 篇论文**，按主题归类。链接来自官方仓库，最近一次全面核验日期为 "
-         f"{d['config']['checked']}；新增与修订项的检查时间见备注或[更新记录](guide/literature-update-2026-10-28.md)。包含明确标识的第三方权重，当前有 {stats(d)['third_party_weights']} 篇。权重文件未下载或运行。", '']
+         f"{d['config']['checked']}；新增与修订项的检查时间见备注或[更新记录]({d['config']['literature_log']})。包含明确标识的第三方权重，当前有 {stats(d)['third_party_weights']} 篇。权重文件未下载或运行。", '']
     for c in d['categories']:
         ps = [p for p in sort_papers(d['papers'][c['id']]) if has_weights(p)]
         if not ps:

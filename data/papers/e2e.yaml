@@ -1,3 +1,25 @@
+- name: LC-ISP
+  title: 'LC-ISP Benchmark: Learning Advanced ISP with Live and Capture Streams'
+  venue: arXiv
+  year: 2026
+  paper: https://arxiv.org/abs/2611.19284
+  status: code
+  tldr: To avoid cross-camera misalignment in paired ISP training, builds 53.9k aligned groups from live and capture
+    streams, including intermediate renderings for modular supervision; a two-stage restoration/enhancement baseline
+    evaluates how these targets support compact RAW-to-sRGB reconstruction across varied scenes.
+  code: https://github.com/CVL-UESTC/LC-ISP
+  framework: PyTorch
+  note: Training and evaluation code released; no baseline checkpoints found. The public data split has been revised;
+    use the released split files.
+- name: LG-FiLM
+  title: 'LG-FiLM: Local-Global Mixture-of-Experts Modulation for RAW-to-RGB Reconstruction'
+  venue: arXiv
+  year: 2026
+  paper: https://arxiv.org/abs/2611.25639
+  status: no-code
+  tldr: To adapt RAW rendering to scene-dependent denoising, color and tone requirements, inserts a small mixture
+    of affine experts at a shared encoder-decoder bottleneck; local neighborhoods and a global scene descriptor
+    predict expert scales, shifts and mixing weights without separate reconstruction pathways.
 - name: RPBA-Net
   title: 'RPBA-Net: An Interpretable Residual Pyramid Bilateral Affine Network for RAW-Domain ISP Enhancement'
   venue: arXiv

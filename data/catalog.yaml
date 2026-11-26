@@ -1,0 +1,1673 @@
+# Source-backed dates and independent publication-type / subtopic annotations.
+# Dates are first arXiv submission dates; missing exact dates fall back to stored publication year.
+# Added/resource dates are recorded events, not inferred from publication dates.
+CA-NoiseGAN:
+  first_published: '2020-08-21'
+  date_source: https://arxiv.org/abs/2008.09370
+MetaISP:
+  first_published: '2024-01-06'
+  date_source: https://arxiv.org/abs/2401.03220
+  types:
+  - method
+  classification_source: https://arxiv.org/abs/2401.03220
+  classification_evidence: To reproduce device-specific color rather than only DSLR-like detail, uses cross-covariance-inspired
+    attention for global semantics and conditions rendering on device metadata, with illuminant estimation when
+    metadata is missing.
+ParamISP:
+  first_published: '2023-12-20'
+  date_source: https://arxiv.org/abs/2312.13313
+  types:
+  - method
+  classification_source: https://arxiv.org/abs/2312.13313
+  classification_evidence: To model ISP variations with capture settings, ParamNet embeds EXIF parameters such as
+    ISO and exposure into control features for forward/inverse ISP networks; enables parameter-aware reconstruction,
+    RAW editing and camera-to-camera transfer.
+PMN:
+  first_published: '2022-07-13'
+  date_source: https://arxiv.org/abs/2207.06103
+Contrastive LL Denoise:
+  first_published: '2023-05-05'
+  date_source: https://arxiv.org/abs/2305.03352
+DualDn:
+  first_published: '2024-09-27'
+  date_source: https://arxiv.org/abs/2409.18783
+EGUOT-ISP:
+  first_published: '2025-12-05'
+  date_source: https://arxiv.org/abs/2512.05635
+NEC-Diff:
+  first_published: '2026-03-20'
+  date_source: https://arxiv.org/abs/2603.20005
+Noise Modeling in One Hour:
+  first_published: '2025-04-30'
+  date_source: https://arxiv.org/abs/2505.00045
+Uni-ISP:
+  first_published: '2024-06-03'
+  date_source: https://arxiv.org/abs/2406.01003
+  types:
+  - method
+  classification_source: https://arxiv.org/abs/2406.01003
+  classification_evidence: To avoid a separate neural ISP for every camera, conditions jointly learned forward/inverse
+    mappings on device embeddings; releases synchronized FiveCam RAW–sRGB pairs and evaluates adaptation to new
+    devices and cross-camera rendering.
+PNNP:
+  first_published: '2023-10-13'
+  date_source: https://arxiv.org/abs/2310.09126
+AWNet:
+  first_published: '2020-08-20'
+  date_source: https://arxiv.org/abs/2008.09228
+RGB-Event ISP:
+  first_published: '2025-01-31'
+  date_source: https://arxiv.org/abs/2501.19129
+  types:
+  - dataset
+  - benchmark
+  classification_source: https://arxiv.org/abs/2501.19129
+  classification_evidence: To establish event-guided ISP evaluation, releases 3,373 pixel-aligned RAW/event captures
+    across 24 scenes, a ColorChecker-referenced conventional pipeline, learned-ISP baselines and a simple event-guided
+    model for studying event contributions.
+SemiISP:
+  first_published: '2025-04-03'
+  date_source: https://arxiv.org/abs/2504.02345
+NPR Color Bias:
+  first_published: '2026-04-30'
+  date_source: https://arxiv.org/abs/2604.28136
+YOND:
+  first_published: '2025-06-04'
+  date_source: https://arxiv.org/abs/2506.03645
+2-Shots in the Dark:
+  first_published: '2025-12-02'
+  date_source: https://arxiv.org/abs/2512.03245
+DarkDiff:
+  first_published: '2025-05-29'
+  date_source: https://arxiv.org/abs/2505.23743
+RawNIND:
+  first_published: '2025-01-15'
+  date_source: https://arxiv.org/abs/2501.08924
+GALOSH:
+  first_published: '2026-07-04'
+  date_source: https://arxiv.org/abs/2607.03768
+LG-FiLM:
+  first_published: '2026-11-19'
+  date_source: https://arxiv.org/abs/2611.25639
+  added: '2026-11-26'
+  added_source: https://github.com/RoryLi98/Awesome-Neural-ISP/blob/main/guide/literature-update-2026-11-26.md
+  types:
+  - method
+  classification_source: https://arxiv.org/abs/2611.25639
+  classification_evidence: To adapt RAW rendering to scene-dependent denoising, color and tone requirements, inserts
+    a small mixture of affine experts at a shared encoder-decoder bottleneck; local neighborhoods and a global scene
+    descriptor predict expert scales, shifts and mixing weights without separate reconstruction pathways.
+Noise Flow:
+  first_published: '2019-08-22'
+  date_source: https://arxiv.org/abs/1908.08453
+Deep Camera:
+  first_published: '2019-08-24'
+  date_source: https://arxiv.org/abs/1908.09191
+Del-Net:
+  first_published: '2021-08-03'
+  date_source: https://arxiv.org/abs/2108.01623
+HERN:
+  first_published: '2019-11-19'
+  date_source: https://arxiv.org/abs/1911.08098
+ISPW / LiteISP-in-the-wild:
+  first_published: '2022-03-20'
+  date_source: https://arxiv.org/abs/2203.10636
+FourierISP:
+  first_published: '2024-01-04'
+  date_source: https://arxiv.org/abs/2401.02161
+RMFA-Net:
+  first_published: '2024-06-17'
+  date_source: https://arxiv.org/abs/2406.11469
+Simple ISP:
+  first_published: '2024-04-17'
+  date_source: https://arxiv.org/abs/2404.11569
+HiMA:
+  first_published: '2025-10-17'
+  date_source: https://arxiv.org/abs/2510.15497
+ERIENet:
+  first_published: '2025-12-17'
+  date_source: https://arxiv.org/abs/2512.15186
+RPBA-Net:
+  first_published: '2026-05-05'
+  date_source: https://arxiv.org/abs/2605.03626
+Color-Blind LL Cameras:
+  first_published: '2026-07-13'
+  date_source: https://arxiv.org/abs/2607.11090
+DeepISP:
+  first_published: '2018-01-20'
+  date_source: https://arxiv.org/abs/1801.06724
+Shallow Night Pipeline:
+  first_published: '2022-04-19'
+  date_source: https://arxiv.org/abs/2204.08972
+ELMformer:
+  first_published: '2022-08-31'
+  date_source: https://arxiv.org/abs/2208.14704
+LED:
+  first_published: '2023-08-07'
+  date_source: https://arxiv.org/abs/2308.03448
+W-Net:
+  first_published: '2019-11-20'
+  date_source: https://arxiv.org/abs/1911.08656
+Bayer Unify Aug:
+  first_published: '2019-04-29'
+  date_source: https://arxiv.org/abs/1904.12945
+PyNET-CA:
+  first_published: '2021-04-07'
+  date_source: https://arxiv.org/abs/2104.02895
+VAR-ISP:
+  first_published: '2026-09-16'
+  date_source: https://arxiv.org/abs/2609.18302
+Modular Neural ISP:
+  first_published: '2025-12-09'
+  date_source: https://arxiv.org/abs/2512.08564
+  types:
+  - method
+  classification_source: https://arxiv.org/abs/2512.08564
+  classification_evidence: To expose controls hidden by monolithic neural ISPs, separates denoising, color processing,
+    photofinishing and upsampling into replaceable learned stages; supports style-specific modules and repeated
+    RAW re-rendering through an interactive editor.
+CBUnet:
+  first_published: '2022-04-19'
+  date_source: https://arxiv.org/abs/2204.08970
+LW-ISP:
+  first_published: '2022-10-08'
+  date_source: https://arxiv.org/abs/2210.03904
+PyNET-V2 Mobile:
+  first_published: '2022-11-08'
+  date_source: https://arxiv.org/abs/2211.06263
+MicroISP:
+  first_published: '2022-11-08'
+  date_source: https://arxiv.org/abs/2211.06770
+LRD:
+  first_published: '2023-07-31'
+  date_source: https://arxiv.org/abs/2307.16508
+CRISPnet:
+  first_published: '2022-03-20'
+  date_source: https://arxiv.org/abs/2203.10562
+  types:
+  - method
+  classification_source: https://arxiv.org/abs/2203.10562
+  classification_evidence: To match a smartphone ISP's scene-dependent color rendition, combines image metadata
+    with classification-derived global semantics; contributes real and HDR-monitor captures spanning lighting, exposure
+    and gain settings for color-focused ISP evaluation.
+PMRID:
+  first_published: '2020-10-14'
+  date_source: https://arxiv.org/abs/2010.06935
+CameraNet:
+  first_published: '2019-08-05'
+  date_source: https://arxiv.org/abs/1908.01481
+PyNET:
+  first_published: '2020-02-13'
+  date_source: https://arxiv.org/abs/2002.05509
+  types:
+  - method
+  classification_source: https://arxiv.org/abs/2002.05509
+  classification_evidence: To replace hand-tuned mobile ISP stages, uses a pyramidal CNN trained progressively on
+    smartphone RAW–DSLR pairs to learn restoration and rendering jointly; releases the 10,000-pair Zurich RAW-to-RGB
+    dataset.
+ELD:
+  first_published: '2020-03-28'
+  date_source: https://arxiv.org/abs/2003.12751
+NODE:
+  first_published: '2019-09-11'
+  date_source: https://arxiv.org/abs/1909.05249
+Pseudo-ISP:
+  first_published: '2021-03-18'
+  date_source: https://arxiv.org/abs/2103.10234
+Unpaired Lightweight ISP:
+  first_published: '2025-05-15'
+  date_source: https://arxiv.org/abs/2505.10420
+ISPDiffuser:
+  first_published: '2025-03-25'
+  date_source: https://arxiv.org/abs/2503.19283
+RPG-VST:
+  first_published: '2026-07-27'
+  date_source: https://arxiv.org/abs/2607.24291
+Unpaired ISP Transfer:
+  first_published: '2026-05-08'
+  date_source: https://arxiv.org/abs/2605.07495
+Nonlocal MatchFilter:
+  first_published: '2026-04-19'
+  date_source: https://arxiv.org/abs/2604.17453
+MeanFlow RAW:
+  first_published: '2026-08-03'
+  date_source: https://arxiv.org/abs/2608.01720
+ExposureDiffusion:
+  first_published: '2023-07-15'
+  date_source: https://arxiv.org/abs/2307.07710
+JDD Double DIP:
+  first_published: '2023-09-18'
+  date_source: https://arxiv.org/abs/2309.09426
+StereoISP:
+  first_published: '2022-11-11'
+  date_source: https://arxiv.org/abs/2211.07390
+JDD Burst Fine-tune:
+  first_published: '2019-05-13'
+  date_source: https://arxiv.org/abs/1905.05092
+Train on RAW & HDR:
+  first_published: '2023-12-06'
+  date_source: https://arxiv.org/abs/2312.03640
+LDM-ISP:
+  first_published: '2023-12-02'
+  date_source: https://arxiv.org/abs/2312.01027
+Retinex-RAWMamba:
+  first_published: '2024-09-11'
+  date_source: https://arxiv.org/abs/2409.07040
+RIECR:
+  first_published: '2026-10-20'
+  date_source: https://arxiv.org/abs/2610.28191
+BJDD / PIPNet:
+  first_published: '2021-04-19'
+  date_source: https://arxiv.org/abs/2104.09398
+Jointly Deblur-Demosaick-Denoise:
+  first_published: '2021-04-13'
+  date_source: https://arxiv.org/abs/2104.06459
+JDD in the Wild:
+  first_published: '2021-01-12'
+  date_source: https://arxiv.org/abs/2101.04442
+DiffuseRAW:
+  first_published: '2023-12-13'
+  date_source: https://arxiv.org/abs/2402.18575
+Efficient Blind RAW Restoration:
+  first_published: '2024-09-26'
+  date_source: https://arxiv.org/abs/2409.18204
+Combine DM & DN:
+  first_published: '2024-08-13'
+  date_source: https://arxiv.org/abs/2408.06684
+RRID:
+  first_published: '2023-12-14'
+  date_source: https://arxiv.org/abs/2312.09063
+SIED:
+  first_published: '2025-06-26'
+  date_source: https://arxiv.org/abs/2506.21132
+QB HybridEVS SSM:
+  first_published: '2025-08-08'
+  date_source: https://arxiv.org/abs/2508.06058
+FrENet:
+  first_published: '2025-05-30'
+  date_source: https://arxiv.org/abs/2505.24407
+SegDem:
+  first_published: '2026-08-08'
+  date_source: https://arxiv.org/abs/2608.07916
+Structural Guidance JDD:
+  first_published: '2026-08-07'
+  date_source: https://arxiv.org/abs/2608.09995
+SID:
+  first_published: '2018-05-04'
+  date_source: https://arxiv.org/abs/1805.01934
+ISP-Agnostic UDC:
+  first_published: '2021-11-02'
+  date_source: https://arxiv.org/abs/2111.01511
+Adaptive Low-Light RAW:
+  first_published: '2020-04-22'
+  date_source: https://arxiv.org/abs/2004.10447
+JDD Two-stage:
+  first_published: '2020-09-14'
+  date_source: https://arxiv.org/abs/2009.06205
+Progressive LL RAW:
+  first_published: '2021-06-28'
+  date_source: https://arxiv.org/abs/2106.14844
+Deep Demosaicing for Edge:
+  first_published: '2019-03-26'
+  date_source: https://arxiv.org/abs/1904.00775
+Low-Light Camera Pipeline:
+  first_published: '2019-04-11'
+  date_source: https://arxiv.org/abs/1904.05939
+Raw Image Deblurring:
+  first_published: '2020-12-08'
+  date_source: https://arxiv.org/abs/2012.04264
+PyNET-QxQ:
+  first_published: '2022-03-08'
+  date_source: https://arxiv.org/abs/2203.04314
+Moiré-Free Demosaick:
+  first_published: '2023-05-15'
+  date_source: https://arxiv.org/abs/2305.08585
+QRNet:
+  first_published: '2024-12-10'
+  date_source: https://arxiv.org/abs/2412.07256
+FDA Low-Light:
+  first_published: '2023-12-11'
+  date_source: https://arxiv.org/abs/2312.06723
+TS-Diff:
+  first_published: '2025-05-07'
+  date_source: https://arxiv.org/abs/2505.04281
+Quad/Nona JDD:
+  first_published: '2025-04-08'
+  date_source: https://arxiv.org/abs/2504.07145
+R3 Bayer Deraining:
+  first_published: '2025-09-28'
+  date_source: https://arxiv.org/abs/2509.24022
+Inheriting Bayer's Legacy:
+  first_published: '2023-03-23'
+  date_source: https://arxiv.org/abs/2303.13571
+BSRAW:
+  first_published: '2023-12-24'
+  date_source: https://arxiv.org/abs/2312.15487
+Few-Shot LL RAW:
+  first_published: '2023-03-27'
+  date_source: https://arxiv.org/abs/2303.15528
+SDAT:
+  first_published: '2023-03-28'
+  date_source: https://arxiv.org/abs/2303.15792
+JDSR:
+  first_published: '2019-11-08'
+  date_source: https://arxiv.org/abs/1911.03558
+LLPackNet:
+  first_published: '2020-11-28'
+  date_source: https://arxiv.org/abs/2011.14133
+Joint DM + HDR:
+  first_published: '2021-11-14'
+  date_source: https://arxiv.org/abs/2111.07281
+Contrastive Subspace ISP:
+  first_published: '2021-04-01'
+  date_source: https://arxiv.org/abs/2104.00253
+RSTCANet:
+  first_published: '2022-04-14'
+  date_source: https://arxiv.org/abs/2204.07098
+RDDM:
+  first_published: '2025-08-26'
+  date_source: https://arxiv.org/abs/2508.19154
+JD3Net:
+  first_published: '2026-01-02'
+  date_source: https://arxiv.org/abs/2601.00703
+DSDNet:
+  first_published: '2025-04-22'
+  date_source: https://arxiv.org/abs/2504.15756
+RAW Rain Removal:
+  first_published: '2023-12-20'
+  date_source: https://arxiv.org/abs/2312.13304
+RAW LLE (TIP):
+  first_published: '2021-12-28'
+  date_source: https://arxiv.org/abs/2112.14022
+SAGAN (Nona-Bayer):
+  first_published: '2021-10-16'
+  date_source: https://arxiv.org/abs/2110.08619
+TENet:
+  first_published: '2019-05-07'
+  date_source: https://arxiv.org/abs/1905.02538
+Kokkinos Demosaick:
+  first_published: '2018-03-14'
+  date_source: https://arxiv.org/abs/1803.05215
+DMCNN:
+  first_published: '2018-02-11'
+  date_source: https://arxiv.org/abs/1802.03769
+DemosaicFormer:
+  first_published: '2024-06-12'
+  date_source: https://arxiv.org/abs/2406.07951
+CDLNet:
+  first_published: '2021-12-02'
+  date_source: https://arxiv.org/abs/2112.00913
+Rectified-Flow LL RAW:
+  first_published: '2025-09-10'
+  date_source: https://arxiv.org/abs/2509.08330
+ISP-driven LLIE Data:
+  first_published: '2025-04-16'
+  date_source: https://arxiv.org/abs/2504.12204
+ASRD:
+  first_published: '2025-07-31'
+  date_source: https://arxiv.org/abs/2507.23219
+BMTNet:
+  first_published: '2025-03-20'
+  date_source: https://arxiv.org/abs/2503.16134
+Pixel-bin Unified Demosaic:
+  first_published: '2026-06-11'
+  date_source: https://arxiv.org/abs/2606.13136
+FBANet:
+  first_published: '2023-09-09'
+  date_source: https://arxiv.org/abs/2309.04803
+  types:
+  - dataset
+  classification_source: https://arxiv.org/abs/2309.04803
+  classification_evidence: To aggregate real bursts without dense pixelwise alignment, combines homography registration
+    with federated affinity fusion; contributes RealBSR-RAW/RGB data for studying real degradation and complementary
+    interframe detail.
+  subtopics:
+  - burst-sr
+Short/Long Raw Pairs:
+  first_published: '2020-07-01'
+  date_source: https://arxiv.org/abs/2007.00199
+EMVD:
+  first_published: '2021-03-09'
+  date_source: https://arxiv.org/abs/2103.05407
+IFFCC:
+  first_published: '2025-02-05'
+  date_source: https://arxiv.org/abs/2502.03494
+RViDeformer:
+  first_published: '2023-05-01'
+  date_source: https://arxiv.org/abs/2305.00767
+  types:
+  - dataset
+  classification_source: https://arxiv.org/abs/2305.00767
+  classification_evidence: To learn realistic motion-aware denoising efficiently, introduces screen-recaptured ReCRVD
+    data and a Transformer with multibranch spatial/temporal attention across local, downsampled global and neighboring
+    windows; reparameterization reduces inference cost.
+GCC:
+  first_published: '2025-02-24'
+  date_source: https://arxiv.org/abs/2502.17435
+Time-Aware AWB:
+  first_published: '2025-04-08'
+  date_source: https://arxiv.org/abs/2504.05623
+  subtopics:
+  - illuminant-estimation
+  classification_source: https://arxiv.org/abs/2504.05623
+  classification_evidence: To estimate light with a small mobile model, combines image colors, time, location and
+    capture metadata in an approximately 5K-parameter network; contributes 3,224 contextual-metadata smartphone
+    captures.
+SAFE:
+  first_published: '2026-08-14'
+  date_source: https://arxiv.org/abs/2608.13967
+RL-AWB:
+  first_published: '2026-01-08'
+  date_source: https://arxiv.org/abs/2601.05249
+Pre/Post-Demosaic Video Denoise:
+  first_published: '2024-10-03'
+  date_source: https://arxiv.org/abs/2410.02572
+Iterative Residual Burst:
+  first_published: '2018-11-29'
+  date_source: https://arxiv.org/abs/1811.12197
+Merging-ISP:
+  first_published: '2019-11-12'
+  date_source: https://arxiv.org/abs/1911.04762
+Night Sight:
+  first_published: '2019-10-24'
+  date_source: https://arxiv.org/abs/1910.11336
+RawHDR:
+  first_published: '2023-09-05'
+  date_source: https://arxiv.org/abs/2309.02020
+  subtopics:
+  - single-shot-hdr
+  classification_source: https://arxiv.org/abs/2309.02020
+  classification_evidence: To recover HDR from a single RAW, learns hard/easy exposure masks and combines informative-channel
+    intensity guidance with global spatial guidance; contributes paired RAW/HDR data for highlights and shadow reconstruction.
+BRVE:
+  first_published: '2024-03-29'
+  date_source: https://arxiv.org/abs/2403.19944
+HDR+SR Bursts:
+  first_published: '2022-07-29'
+  date_source: https://arxiv.org/abs/2207.14671
+  subtopics:
+  - burst-sr
+  - multi-exposure-hdr
+  classification_source: https://arxiv.org/abs/2207.14671
+  classification_evidence: To reconstruct HDR and resolution together, jointly processes exposure-bracketed handheld
+    RAW bursts rather than cascading separate merging and upscaling stages; exploits spatial and exposure diversity
+    for a high-resolution HDR color output.
+Raw/sRGB HDR Video:
+  first_published: '2023-04-10'
+  date_source: https://arxiv.org/abs/2304.04773
+Burstormer:
+  first_published: '2023-04-03'
+  date_source: https://arxiv.org/abs/2304.01194
+  subtopics:
+  - burst-sr
+  classification_source: https://arxiv.org/abs/2304.01194
+  classification_evidence: To exchange information under complex burst motion, uses a Transformer with deformable
+    alignment, reference-feature enrichment and cyclic burst sampling; progressively fuses local/nonlocal context
+    before upsampling.
+Real Scene SR with Raw:
+  first_published: '2019-05-29'
+  date_source: https://arxiv.org/abs/1905.12156
+LatentBurst:
+  first_published: '2026-04-25'
+  date_source: https://arxiv.org/abs/2604.23268
+  subtopics:
+  - burst-sr
+  classification_source: https://arxiv.org/abs/2604.23268
+  classification_evidence: To reconstruct Hexadeca-Bayer bursts on mobile hardware, uses latent pyramid alignment/fusion
+    and an efficient U-Net; optical-flow fine-tuning and two-step distillation address motion and synthetic-to-real
+    domain gaps.
+GenMFSR:
+  first_published: '2026-03-19'
+  date_source: https://arxiv.org/abs/2603.19187
+RawHDRV:
+  first_published: '2026-09-23'
+  date_source: https://arxiv.org/abs/2609.27274
+Synthetic Dense Illuminant:
+  first_published: '2026-10-05'
+  date_source: https://arxiv.org/abs/2610.06508
+  subtopics:
+  - illuminant-estimation
+  classification_source: https://arxiv.org/abs/2610.06508
+  classification_evidence: To obtain dense illumination truth cheaply, derives per-pixel illuminant chromaticity
+    from physically rendered 3D scenes; generates 74,321 controlled-light images for pretraining single- and multi-illuminant
+    estimators.
+RViDeNet:
+  first_published: '2020-03-31'
+  date_source: https://arxiv.org/abs/2003.14013
+  types:
+  - dataset
+  classification_source: https://arxiv.org/abs/2003.14013
+  classification_evidence: To obtain dynamic-scene clean/noisy supervision, records controllable motion as repeated
+    static moments for CRVD; separately denoises packed Bayer subsequences using temporal/spatial/channel correlations,
+    then fuses RAW and optionally renders sRGB.
+Zoom to Learn:
+  first_published: '2019-05-13'
+  date_source: https://arxiv.org/abs/1905.05169
+Burst Dark Enhancement:
+  first_published: '2020-06-17'
+  date_source: https://arxiv.org/abs/2006.09845
+Tri-Exposure Quad-Bayer HDR:
+  first_published: '2021-03-19'
+  date_source: https://arxiv.org/abs/2103.10982
+FloRNN:
+  first_published: '2022-04-12'
+  date_source: https://arxiv.org/abs/2204.05532
+WB LUTs:
+  first_published: '2024-04-15'
+  date_source: https://arxiv.org/abs/2404.10133
+Bracket Restoration:
+  first_published: '2024-04-16'
+  date_source: https://arxiv.org/abs/2404.10358
+BurstM:
+  first_published: '2024-09-21'
+  date_source: https://arxiv.org/abs/2409.15384
+  subtopics:
+  - burst-sr
+  classification_source: https://arxiv.org/abs/2409.15384
+  classification_evidence: To support flexible-scale burst SR, estimates optical flow for frame alignment and continuous
+    Fourier coefficients for high-frequency textures; one model reconstructs several output scale factors.
+CCMNet:
+  first_published: '2025-04-10'
+  date_source: https://arxiv.org/abs/2504.07959
+Keyframe SSM Burst SR:
+  first_published: '2025-03-25'
+  date_source: https://arxiv.org/abs/2503.19634
+  subtopics:
+  - burst-sr
+  classification_source: https://arxiv.org/abs/2503.19634
+  classification_evidence: To scale burst SR efficiently, concentrates reconstruction compute on the keyframe and
+    extracts subpixel priors through Gather–Aggregate–Scatter transfer; wavelet-conditioned state-space routing
+    emphasizes high-frequency information while preserving native-view features.
+BRACE:
+  first_published: '2026-06-29'
+  date_source: https://arxiv.org/abs/2606.29845
+  resources_updated: '2026-11-26'
+  resources_source: https://github.com/ZZH-qwq/BRACE
+  types:
+  - dataset
+  classification_source: https://arxiv.org/abs/2606.29845
+  classification_evidence: To remove exposure-dependent flicker bands, fuses bracketed RAW with a frequency-aware
+    prior and multiscale spatial cross-attention; contributes synthetic/real Bricker captures and a stripe-frequency
+    consistency metric.
+RAWPrism:
+  first_published: '2026-11-25'
+  date_source: https://arxiv.org/abs/2611.34359
+  added: '2026-11-26'
+  added_source: https://github.com/RoryLi98/Awesome-Neural-ISP/blob/main/guide/literature-update-2026-11-26.md
+  resources_updated: '2026-11-26'
+  resources_source: https://github.com/TianYi-Hu-AIer/rawprism-code
+  types:
+  - dataset
+  - benchmark
+  classification_source: https://arxiv.org/abs/2611.34359
+  classification_evidence: To unify exposure, focus and infrared-visible fusion before ISP rendering, combines CFA-aware
+    representations, task-conditioned source gating and a shared backbone; contributes captured multi-exposure/multi-focus
+    pairs and reconstructed visible-RAW infrared pairs with task-specific evaluation protocols.
+  subtopics:
+  - raw-fusion
+VD_raw:
+  first_published: '2023-10-31'
+  date_source: https://arxiv.org/abs/2310.20332
+GMTNet:
+  first_published: '2023-04-13'
+  date_source: https://arxiv.org/abs/2304.06703
+BSRT:
+  first_published: '2022-04-18'
+  date_source: https://arxiv.org/abs/2204.08332
+  subtopics:
+  - burst-sr
+  classification_source: https://arxiv.org/abs/2204.08332
+  classification_evidence: To recover burst detail under motion, combines a Swin Transformer backbone with pyramid
+    flow-guided deformable alignment; models long-range structure while merging complementary textures from accurately
+    aligned RAW frames.
+Deep Snapshot HDR:
+  first_published: '2020-11-20'
+  date_source: https://arxiv.org/abs/2011.10232
+  subtopics:
+  - single-shot-hdr
+  classification_source: https://arxiv.org/abs/2011.10232
+  classification_evidence: To reconstruct HDR from a multi-exposure CFA, jointly learns missing colors and exposure
+    fusion with luminance-normalized inputs/losses; balances errors in bright and dark regions regardless of absolute
+    radiance.
+Deep-Rep:
+  first_published: '2021-08-18'
+  date_source: https://arxiv.org/abs/2108.08286
+Residual JDSR:
+  first_published: '2018-02-19'
+  date_source: https://arxiv.org/abs/1802.06573
+WB Color Space:
+  first_published: '2025-12-10'
+  date_source: https://arxiv.org/abs/2512.09383
+  subtopics:
+  - wb-editing
+  classification_source: https://arxiv.org/abs/2512.09383
+  classification_evidence: To separate brightness from color during white-balance editing, learns a perception-inspired
+    HSI space with adjustable chromatic mapping and a matching Mamba network; improves correction through representation
+    rather than fixed color coordinates.
+Camera-Agnostic WB Pref.:
+  first_published: '2025-07-02'
+  date_source: https://arxiv.org/abs/2507.01342
+Alignment-free Raw Video Demoire:
+  first_published: '2024-08-20'
+  date_source: https://arxiv.org/abs/2408.10679
+BurstGP:
+  first_published: '2026-04-26'
+  date_source: https://arxiv.org/abs/2604.23508
+  subtopics:
+  - burst-sr
+  classification_source: https://arxiv.org/abs/2604.23508
+  classification_evidence: To add realistic texture to burst SR, augments a conventional reconstructor with multiframe
+    diffusion priors, degradation-aware conditioning and an sRGB-to-linear inverter; controls generative detail
+    while retaining linear-domain fidelity.
+VJDD:
+  first_published: '2023-12-25'
+  date_source: https://arxiv.org/abs/2312.16247
+Real-RawVSR:
+  first_published: '2022-09-26'
+  date_source: https://arxiv.org/abs/2209.12475
+  types:
+  - dataset
+  classification_source: https://arxiv.org/abs/2209.12475
+  classification_evidence: To benchmark real RAW-video super-resolution, captures 450 synchronized low/high-resolution
+    pairs with a beam splitter; a dual-branch network co-aligns and fuses packed RGGB and original Bayer sequences
+    to reconstruct high-resolution sRGB.
+KBNet:
+  first_published: '2021-12-14'
+  date_source: https://arxiv.org/abs/2112.07315
+  subtopics:
+  - burst-sr
+  classification_source: https://arxiv.org/abs/2112.07315
+  classification_evidence: To handle unknown burst blur, estimates kernel-related priors and conditions pyramid
+    deformable alignment on them; integrates degradation awareness into RAW-frame fusion for blind super-resolution.
+AID:
+  first_published: '2024-02-28'
+  date_source: https://arxiv.org/abs/2402.18277
+  subtopics:
+  - mixed-light
+  classification_source: https://arxiv.org/abs/2402.18277
+  classification_evidence: To separate multiple illuminants, assigns slot-attention representations to individual
+    lights and predicts their chromaticities/weight maps; centroid-matching loss regularizes slot activation before
+    spatial illumination fusion.
+GCP-Net:
+  first_published: '2021-01-25'
+  date_source: https://arxiv.org/abs/2101.09870
+Deep Burst Denoising:
+  first_published: '2017-12-15'
+  date_source: https://arxiv.org/abs/1712.05790
+  subtopics:
+  - burst-denoise
+  classification_source: https://arxiv.org/abs/1712.05790
+  classification_evidence: To fuse an arbitrary number of noisy frames, adds recurrent fully convolutional integration
+    to a single-frame denoiser; incrementally reuses past observations and evaluates the design for denoising and
+    super-resolution.
+KPN:
+  first_published: '2017-12-06'
+  date_source: https://arxiv.org/abs/1712.02327
+  subtopics:
+  - burst-denoise
+  classification_source: https://arxiv.org/abs/1712.02327
+  classification_evidence: To align and denoise handheld bursts jointly, predicts spatially varying spatiotemporal
+    kernels from noisy frames and noise levels; realistic noise simulation and annealed training losses help avoid
+    poor local minima.
+DarkVRAI:
+  first_published: '2025-08-31'
+  date_source: https://arxiv.org/abs/2509.00917
+Revisiting MIWB:
+  first_published: '2025-03-18'
+  date_source: https://arxiv.org/abs/2503.14774
+  subtopics:
+  - mixed-light
+  classification_source: https://arxiv.org/abs/2503.14774
+  classification_evidence: To improve multi-illuminant correction beyond linear preset blending, uses a compact
+    Transformer modeling spatial dependencies across five WB renditions; contributes over 16,000 multilight images
+    with corrected references.
+DEBIR:
+  first_published: '2026-03-23'
+  date_source: https://arxiv.org/abs/2603.21784
+  subtopics:
+  - multi-exposure-hdr
+  classification_source: https://arxiv.org/abs/2603.21784
+  classification_evidence: To adapt burst acquisition to motion and lighting, BAENet predicts per-frame exposure
+    from a preview, motion and gain; a differentiable burst simulator and staged training jointly optimize capture
+    and restoration.
+VLM-CC:
+  first_published: '2026-05-19'
+  date_source: https://arxiv.org/abs/2605.19613
+Efficient Raw HDR:
+  first_published: '2023-06-17'
+  date_source: https://arxiv.org/abs/2306.10311
+  subtopics:
+  - multi-exposure-hdr
+  classification_source: https://arxiv.org/abs/2306.10311
+  classification_evidence: To deploy RAW HDR reconstruction efficiently, RepUNet uses structural reparameterization
+    and a motion-alignment loss against ghosting; contributes the RealRaw-HDR data-formation pipeline and real-capture
+    benchmark.
+QMambaBSR:
+  first_published: '2024-08-16'
+  date_source: https://arxiv.org/abs/2408.08665
+  subtopics:
+  - burst-sr
+  classification_source: https://arxiv.org/abs/2408.08665
+  classification_evidence: To distinguish consistent subpixel detail from random burst noise, combines interframe
+    queries with intraframe state-space scanning; adaptive upsampling predicts kernels from the recovered subpixel
+    distribution for scene-dependent reconstruction.
+BinRVR:
+  first_published: '2026-08-17'
+  date_source: https://arxiv.org/abs/2608.16756
+Neural Block-wise Auto-exposure:
+  first_published: '2026-10-09'
+  date_source: https://arxiv.org/abs/2610.18733
+CURL:
+  first_published: '2019-11-29'
+  date_source: https://arxiv.org/abs/1911.13175
+Structured-Output CC:
+  first_published: '2016-07-13'
+  date_source: https://arxiv.org/abs/1607.03856
+DPED:
+  first_published: '2017-04-08'
+  date_source: https://arxiv.org/abs/1704.02470
+FFCC:
+  first_published: '2016-11-23'
+  date_source: https://arxiv.org/abs/1611.07596
+CNN CC (Bianco):
+  first_published: '2015-04-17'
+  date_source: https://arxiv.org/abs/1504.04548
+Style-AWB:
+  first_published: '2022-10-17'
+  date_source: https://arxiv.org/abs/2210.09090
+Illum–Sensor Mapping:
+  first_published: '2025-08-20'
+  date_source: https://arxiv.org/abs/2508.14730
+DeNIM:
+  first_published: '2023-08-07'
+  date_source: https://arxiv.org/abs/2308.03939
+Meta-Learning CC:
+  first_published: '2018-11-28'
+  date_source: https://arxiv.org/abs/1811.11788
+DeepLPF:
+  first_published: '2020-03-31'
+  date_source: https://arxiv.org/abs/2003.13985
+Multi-Hypothesis CC:
+  first_published: '2020-02-28'
+  date_source: https://arxiv.org/abs/2002.12896
+3D-LUT:
+  first_published: '2020-09-30'
+  date_source: https://arxiv.org/abs/2009.14468
+Convolutional Mean:
+  first_published: '2020-01-14'
+  date_source: https://arxiv.org/abs/2001.04911
+  subtopics:
+  - illuminant-estimation
+  classification_source: https://arxiv.org/abs/2001.04911
+  classification_evidence: To estimate illuminants at low latency, uses a roughly 1.1K-parameter CNN operating on
+    48×32 thumbnails; demonstrates the accuracy/compute trade-off without high-resolution or deep backbone processing.
+Temporal CC Benchmark:
+  first_published: '2020-03-08'
+  date_source: https://arxiv.org/abs/2003.03763
+  types:
+  - dataset
+  classification_source: https://arxiv.org/abs/2003.03763
+  classification_evidence: To evaluate multi-frame illumination estimation consistently, releases 600 real mobile
+    viewfinder sequences with a fixed split and a temporal baseline; compares over twenty methods under a shared
+    protocol.
+Deep WB Editing:
+  first_published: '2020-04-03'
+  date_source: https://arxiv.org/abs/2004.01354
+C5:
+  first_published: '2020-11-24'
+  date_source: https://arxiv.org/abs/2011.11890
+MBISPLD:
+  first_published: '2022-01-10'
+  date_source: https://arxiv.org/abs/2201.03210
+Enriched Illuminants:
+  first_published: '2022-03-21'
+  date_source: https://arxiv.org/abs/2203.11068
+  subtopics:
+  - illuminant-estimation
+  classification_source: https://arxiv.org/abs/2203.11068
+  classification_evidence: To diversify color-constancy supervision across sensors, relights white-balanced RAW/sRGB
+    with sensor-independent sampled illuminants; a shared-backbone cascaded model with stage-specific attention
+    improves compact cross-camera learning.
+INTEL-TAU:
+  first_published: '2019-10-23'
+  date_source: https://arxiv.org/abs/1910.10404
+  types:
+  - dataset
+  classification_source: https://arxiv.org/abs/1910.10404
+  classification_evidence: To evaluate camera/scene generalization, releases 7,022 high-resolution images from three
+    camera models with illuminant references; provides corrected/uncorrected mobile color-shading variants and benchmarks
+    existing estimators.
+SepLUT:
+  first_published: '2022-07-18'
+  date_source: https://arxiv.org/abs/2207.08351
+SRISP:
+  first_published: '2023-03-24'
+  date_source: https://arxiv.org/abs/2303.13916
+NILUT:
+  first_published: '2023-06-20'
+  date_source: https://arxiv.org/abs/2306.11920
+Semantic WB:
+  first_published: '2018-02-01'
+  date_source: https://arxiv.org/abs/1802.00153
+  subtopics:
+  - illuminant-estimation
+  classification_source: https://arxiv.org/abs/1802.00153
+  classification_evidence: To use object semantics as illumination cues, feeds segmentation-derived semantic information
+    alongside color/spatial features to a CNN; jointly estimates illuminant color and gamma parameters.
+RAW-Diffusion:
+  first_published: '2024-11-20'
+  date_source: https://arxiv.org/abs/2411.13150
+MERIT:
+  first_published: '2026-03-21'
+  date_source: https://arxiv.org/abs/2603.20836
+Physically-Informed Raw2Raw:
+  first_published: '2025-06-10'
+  date_source: https://arxiv.org/abs/2506.08650
+C2LUT:
+  first_published: '2026-07-13'
+  date_source: https://arxiv.org/abs/2607.11681
+Multispectral CC:
+  first_published: '2025-12-09'
+  date_source: https://arxiv.org/abs/2512.08441
+C4:
+  first_published: '2019-12-24'
+  date_source: https://arxiv.org/abs/1912.11180
+Multi-color Balance:
+  first_published: '2021-05-21'
+  date_source: https://arxiv.org/abs/2105.10228
+Mixed-Illuminant AWB:
+  first_published: '2021-09-17'
+  date_source: https://arxiv.org/abs/2109.08750
+  subtopics:
+  - mixed-light
+  classification_source: https://arxiv.org/abs/2109.08750
+  classification_evidence: To correct spatially mixed lighting without one global illuminant, renders several preset
+    white balances and learns per-pixel blending maps; fuses these alternatives into a locally corrected output.
+AdaInt:
+  first_published: '2022-04-29'
+  date_source: https://arxiv.org/abs/2204.13983
+Overexposure Mask Fusion:
+  first_published: '2022-10-20'
+  date_source: https://arxiv.org/abs/2210.11511
+Chroma from Luminance CC:
+  first_published: '2015-06-06'
+  date_source: https://arxiv.org/abs/1506.02167
+Exposure:
+  first_published: '2017-09-27'
+  date_source: https://arxiv.org/abs/1709.09602
+Rawformer:
+  first_published: '2024-04-16'
+  date_source: https://arxiv.org/abs/2404.10700
+RAW-Flow:
+  first_published: '2026-01-28'
+  date_source: https://arxiv.org/abs/2601.20364
+Edit-aware RAW:
+  first_published: '2025-12-05'
+  date_source: https://arxiv.org/abs/2512.05859
+Adaptive Color Grading:
+  first_published: '2026-09-18'
+  date_source: https://arxiv.org/abs/2609.21169
+Reverse Style Transfer ISP:
+  first_published: '2022-10-17'
+  date_source: https://arxiv.org/abs/2210.09074
+MIMT:
+  first_published: '2022-11-16'
+  date_source: https://arxiv.org/abs/2211.08772
+  subtopics:
+  - mixed-light
+  classification_source: https://arxiv.org/abs/2211.08772
+  classification_evidence: To separate local surface color from multiple lights, adds achromatic-pixel detection
+    and surface-similarity auxiliary tasks; a local feature-preservation constraint maintains surface consistency
+    as illumination changes.
+WB Augmenter:
+  first_published: '2019-12-15'
+  date_source: https://arxiv.org/abs/1912.06960
+Bag of Color Features:
+  first_published: '2019-06-11'
+  date_source: https://arxiv.org/abs/1906.04445
+CSRNet:
+  first_published: '2020-09-22'
+  date_source: https://arxiv.org/abs/2009.10390
+Unsupervised CC:
+  first_published: '2017-12-01'
+  date_source: https://arxiv.org/abs/1712.00436
+Learnable CCM RAW Recon:
+  first_published: '2024-09-04'
+  date_source: https://arxiv.org/abs/2409.02497
+SEL-CIE:
+  first_published: '2024-05-20'
+  date_source: https://arxiv.org/abs/2405.12265
+PrefLUT:
+  first_published: '2026-09-28'
+  date_source: https://arxiv.org/abs/2609.34133
+FlowTool:
+  first_published: '2026-09-28'
+  date_source: https://arxiv.org/abs/2609.35673
+CIE XYZ Net:
+  first_published: '2020-06-23'
+  date_source: https://arxiv.org/abs/2006.12709
+Interactive WB:
+  first_published: '2020-09-26'
+  date_source: https://arxiv.org/abs/2009.12632
+  subtopics:
+  - wb-editing
+  classification_source: https://arxiv.org/abs/2009.12632
+  classification_evidence: To support postcapture user control, links nonlinear WB color mappings to selected reference
+    colors; extends automatic correction to interactive adjustment of camera-rendered images without access to RAW.
+SIIE:
+  first_published: '2019-12-14'
+  date_source: https://arxiv.org/abs/1912.06888
+Patch-wise Bright Pixels CC:
+  first_published: '2019-11-17'
+  date_source: https://arxiv.org/abs/1911.07177
+CCC:
+  first_published: '2015-07-02'
+  date_source: https://arxiv.org/abs/1507.00410
+HDRNet:
+  first_published: '2017-07-10'
+  date_source: https://arxiv.org/abs/1707.02880
+ReRAW:
+  first_published: '2025-03-04'
+  date_source: https://arxiv.org/abs/2503.03782
+RawGen:
+  first_published: '2026-03-31'
+  date_source: https://arxiv.org/abs/2604.00093
+SpiralDiff:
+  first_published: '2026-03-16'
+  date_source: https://arxiv.org/abs/2603.14885
+Separate Illuminants:
+  first_published: '2018-11-29'
+  date_source: https://arxiv.org/abs/1811.12481
+  subtopics:
+  - mixed-light
+  classification_source: https://arxiv.org/abs/1811.12481
+  classification_evidence: To separate a two-light scene from one image, predicts pixelwise reflectance chromaticity
+    with a physics-informed network/loss; combines it with an illumination-separation formulation to recover each
+    light's scene appearance.
+LoopLUT:
+  first_published: '2026-09-27'
+  date_source: https://arxiv.org/abs/2609.33593
+DRL-ISP:
+  first_published: '2022-07-07'
+  date_source: https://arxiv.org/abs/2207.03081
+ρ-Vision:
+  first_published: '2022-12-15'
+  date_source: https://arxiv.org/abs/2212.07778
+LIS:
+  first_published: '2023-04-27'
+  date_source: https://arxiv.org/abs/2304.14298
+All You Need is RAW:
+  first_published: '2021-12-16'
+  date_source: https://arxiv.org/abs/2112.09219
+Raw Bayer Synthesis for CV-ISP:
+  first_published: '2021-10-25'
+  date_source: https://arxiv.org/abs/2110.12823
+ISP4ML:
+  first_published: '2019-11-18'
+  date_source: https://arxiv.org/abs/1911.07954
+Matching in the Dark:
+  first_published: '2021-09-08'
+  date_source: https://arxiv.org/abs/2109.03585
+  types:
+  - dataset
+  classification_source: https://arxiv.org/abs/2109.03585
+  classification_evidence: To benchmark local matching under extreme darkness, provides paired RAW scenes in MID
+    and compares eight enhancement methods with eleven matching pipelines; studies whether preserved sensor precision
+    improves feature correspondence.
+Scene-Dependent Imaging:
+  first_published: '2017-07-26'
+  date_source: https://arxiv.org/abs/1707.08350
+RAW-Bench:
+  first_published: '2025-03-21'
+  date_source: https://arxiv.org/abs/2503.17027
+  types:
+  - dataset
+  - benchmark
+  classification_source: https://arxiv.org/abs/2503.17027
+  classification_evidence: To test RAW-domain robustness, extends learnable ISP input adapters and model-level adaptation
+    with 17 sensor-domain corruptions and RAW augmentation; evaluates pretrained visual models under imaging and
+    environmental shifts.
+  subtopics:
+  - direct-raw
+Dark-ISP:
+  first_published: '2025-09-11'
+  date_source: https://arxiv.org/abs/2509.09183
+RAW Keypoints:
+  first_published: '2025-03-11'
+  date_source: https://arxiv.org/abs/2503.08673
+RL Photo-Finishing Tuning:
+  first_published: '2025-03-10'
+  date_source: https://arxiv.org/abs/2503.07300
+RAWDet-7:
+  first_published: '2026-02-03'
+  date_source: https://arxiv.org/abs/2602.03760
+  types:
+  - dataset
+  - benchmark
+  classification_source: https://arxiv.org/abs/2602.03760
+  classification_evidence: To measure detection under RAW quantization, provides multicamera/multilight RAW data
+    annotated for seven categories plus object descriptions derived from high-resolution sRGB; supports evaluation
+    of information loss at reduced bit depth.
+SingleHDR:
+  first_published: '2020-04-02'
+  date_source: https://arxiv.org/abs/2004.01179
+CycleISP:
+  first_published: '2020-03-17'
+  date_source: https://arxiv.org/abs/2003.07761
+ReconfigISP:
+  first_published: '2021-09-10'
+  date_source: https://arxiv.org/abs/2109.04760
+Lightweight HDR ISP:
+  first_published: '2022-04-04'
+  date_source: https://arxiv.org/abs/2204.01795
+AdaptiveISP:
+  first_published: '2024-10-30'
+  date_source: https://arxiv.org/abs/2410.22939
+  subtopics:
+  - task-isp
+  classification_source: https://arxiv.org/abs/2410.22939
+  classification_evidence: To adapt processing structure and settings per scene, trains a reinforcement-learning
+    policy to choose ISP modules and parameters using detection rewards; jointly optimizes the pipeline rather than
+    a fixed viewing-quality objective.
+Real-World Camera Pipeline:
+  first_published: '2024-11-16'
+  date_source: https://arxiv.org/abs/2411.10773
+Dirty Pixels:
+  first_published: '2017-01-23'
+  date_source: https://arxiv.org/abs/1701.06487
+  subtopics:
+  - task-isp
+  classification_source: https://arxiv.org/abs/1701.06487
+  classification_evidence: To optimize imaging for recognition, jointly trains differentiable demosaicing, denoising,
+    deblurring, tone mapping and classification; replaces isolated perceptual tuning with downstream task supervision
+    on simulated and captured data.
+Reconfiguring Pipeline:
+  first_published: '2017-05-11'
+  date_source: https://arxiv.org/abs/1705.04352
+SFA RAW Detection:
+  first_published: '2025-08-02'
+  date_source: https://arxiv.org/abs/2508.01396
+RAWIC:
+  first_published: '2026-03-30'
+  date_source: https://arxiv.org/abs/2603.28105
+POS-ISP:
+  first_published: '2026-04-08'
+  date_source: https://arxiv.org/abs/2604.06938
+  subtopics:
+  - task-isp
+  classification_source: https://arxiv.org/abs/2604.06938
+  classification_evidence: To avoid repeated sequential pipeline execution during search, predicts the full ISP
+    module sequence and parameters in one pass; sequence-level reinforcement learning uses only terminal task rewards
+    without intermediate supervision.
+RAWild:
+  first_published: '2026-05-07'
+  date_source: https://arxiv.org/abs/2605.05941
+SimROD:
+  first_published: '2025-03-10'
+  date_source: https://arxiv.org/abs/2503.07101
+RawVLA:
+  first_published: '2026-09-29'
+  date_source: https://arxiv.org/abs/2609.37530
+Beyond Bayer:
+  first_published: '2026-06-23'
+  date_source: https://arxiv.org/abs/2606.24096
+  subtopics:
+  - sensor-design
+  classification_source: https://arxiv.org/abs/2606.24096
+  classification_evidence: To optimize camera measurements for driving segmentation, differentiates a RAW-to-task
+    pipeline through CFA and optics; controlled comparisons favor learned 2×2 CFA weights while retaining an identity
+    PSF under the studied simulation.
+CRAW:
+  first_published: '2026-11-18'
+  date_source: https://arxiv.org/abs/2611.24805
+  added: '2026-11-26'
+  added_source: https://github.com/RoryLi98/Awesome-Neural-ISP/blob/main/guide/literature-update-2026-11-26.md
+  resources_updated: '2026-11-26'
+  resources_source: https://github.com/coolsyn2000/CRAW
+  types:
+  - method
+  classification_source: https://arxiv.org/abs/2611.24805
+  classification_evidence: To reduce wearable-camera compute and transmission costs without spending bits on sensor
+    noise, jointly trains a lightweight RAW encoder and a larger backend decoder for compression, denoising and
+    demosaicing; distills a smaller sender and evaluates reconstruction, bitrate and device latency.
+Lossless Mosaic Compression:
+  first_published: '2020-01-28'
+  date_source: https://arxiv.org/abs/2001.10484
+Raw-to-Raw (Semi-Sup.):
+  first_published: '2021-06-25'
+  date_source: https://arxiv.org/abs/2106.13883
+IA-YOLO:
+  first_published: '2021-12-15'
+  date_source: https://arxiv.org/abs/2112.08088
+RAWtoBit:
+  first_published: '2022-08-16'
+  date_source: https://arxiv.org/abs/2208.07639
+GenISP:
+  first_published: '2022-05-07'
+  date_source: https://arxiv.org/abs/2205.03688
+Camera Pipeline Simulation:
+  first_published: '2019-04-18'
+  date_source: https://arxiv.org/abs/1904.08825
+Raw or Cooked:
+  first_published: '2023-01-21'
+  date_source: https://arxiv.org/abs/2301.08965
+ISP-less CV:
+  first_published: '2022-10-11'
+  date_source: https://arxiv.org/abs/2210.05451
+DynamicISP:
+  first_published: '2022-11-02'
+  date_source: https://arxiv.org/abs/2211.01146
+HDR Tone Mapping for Detection:
+  first_published: '2026-08-31'
+  date_source: https://arxiv.org/abs/2608.30400
+ILLRAW:
+  first_published: '2026-11-02'
+  date_source: https://arxiv.org/abs/2611.02995
+  added: '2026-11-26'
+  added_source: https://github.com/RoryLi98/Awesome-Neural-ISP/blob/main/guide/literature-update-2026-11-26.md
+  types:
+  - method
+  classification_source: https://arxiv.org/abs/2611.02995
+  classification_evidence: To preserve linear sensor cues for detection, learns RAW features directly through a
+    lightweight input adapter; an illumination mask and Bayer-channel-sensitive embeddings are combined by illumination
+    attention fusion, with evaluation on AODRaw, LOD and PascalRAW under varied exposure.
+  subtopics:
+  - direct-raw
+Beyond R2LCM:
+  first_published: '2023-06-21'
+  date_source: https://arxiv.org/abs/2306.12058
+MAET:
+  first_published: '2022-05-06'
+  date_source: https://arxiv.org/abs/2205.03346
+Unprocessing:
+  first_published: '2018-11-27'
+  date_source: https://arxiv.org/abs/1811.11127
+Log-Gradient Input:
+  first_published: '2022-03-04'
+  date_source: https://arxiv.org/abs/2203.02571
+RAW-Adapter:
+  first_published: '2024-08-27'
+  date_source: https://arxiv.org/abs/2408.14802
+APP (Beyond RGB):
+  first_published: '2025-03-17'
+  date_source: https://arxiv.org/abs/2503.13163
+Bayer-Domain Video CV:
+  first_published: '2025-08-08'
+  date_source: https://arxiv.org/abs/2508.05990
+Language Color ISP Tuning:
+  first_published: '2025-09-13'
+  date_source: https://arxiv.org/abs/2509.10765
+Synthetic RAW Aug (Person Det):
+  first_published: '2026-05-21'
+  date_source: https://arxiv.org/abs/2605.22455
+MambaRaw:
+  first_published: '2026-06-23'
+  date_source: https://arxiv.org/abs/2606.24479
+FreqAdapt:
+  first_published: '2026-08-04'
+  date_source: https://arxiv.org/abs/2608.03385
+Dem2TA:
+  first_published: '2026-11-20'
+  date_source: https://arxiv.org/abs/2611.27209
+  added: '2026-11-26'
+  added_source: https://github.com/RoryLi98/Awesome-Neural-ISP/blob/main/guide/literature-update-2026-11-26.md
+  types:
+  - method
+  classification_source: https://arxiv.org/abs/2611.27209
+  classification_evidence: To integrate demosaicing into downstream perception, jointly adapts a pretrained reconstruction
+    frontend and task network with fidelity supervision and semantic/task representation alignment; then freezes
+    reconstruction and learns local ISP rendering for RAW detection and box-prompted segmentation.
+  subtopics:
+  - task-isp
+Fully-Quantized Face Detector:
+  first_published: '2023-11-02'
+  date_source: https://arxiv.org/abs/2311.01001
+Raw Instinct:
+  first_published: '2024-03-21'
+  date_source: https://arxiv.org/abs/2403.14439
+ISP Distillation:
+  first_published: '2021-01-25'
+  date_source: https://arxiv.org/abs/2101.10203
+TA-ISP:
+  first_published: '2025-09-17'
+  date_source: https://arxiv.org/abs/2509.13762
+  subtopics:
+  - task-isp
+  classification_source: https://arxiv.org/abs/2509.13762
+  classification_evidence: To avoid a heavy neural renderer or rigid parameter tuning, predicts multiscale modulation
+    operators in a compact RAW-to-RGB adapter; optimizes representations for pretrained detection/segmentation models
+    across day and night.
+γ-Quant:
+  first_published: '2025-09-26'
+  date_source: https://arxiv.org/abs/2509.22448
+AODRaw:
+  first_published: '2024-11-24'
+  date_source: https://arxiv.org/abs/2411.15678
+Raw-JPEG Adapter:
+  first_published: '2025-09-23'
+  date_source: https://arxiv.org/abs/2509.19624
+UniISP:
+  first_published: '2026-05-08'
+  date_source: https://arxiv.org/abs/2605.07359
+MAI 2021 ISP:
+  first_published: '2021-05-17'
+  date_source: https://arxiv.org/abs/2105.07809
+  types:
+  - challenge
+  classification_source: https://arxiv.org/abs/2105.07809
+  classification_evidence: To measure learned ISP on mobile NPUs, provides Sony Quad-Bayer RAW/medium-format RGB
+    pairs and evaluates NPU-compatible models; reports both reconstruction fidelity and actual full-HD processing
+    latency.
+MIPI 2023 RGBW Remosaic:
+  first_published: '2023-04-20'
+  date_source: https://arxiv.org/abs/2304.10551
+  types:
+  - challenge
+  classification_source: https://arxiv.org/abs/2304.10551
+  classification_evidence: To process RGBW sensors with existing Bayer pipelines, benchmarks joint remosaicing/denoising
+    and compares top methods using PSNR, SSIM, LPIPS and distribution metrics; documents the challenge protocol
+    and results.
+RL Self-Enhancing ISP:
+  first_published: '2021-11-15'
+  date_source: https://arxiv.org/abs/2111.07499
+Low-light ISP Survey (2025):
+  first_published: '2025-02-09'
+  date_source: https://arxiv.org/abs/2502.05995
+  types:
+  - survey
+  classification_source: https://arxiv.org/abs/2502.05995
+  classification_evidence: To organize low-illumination enhancement methods, reviews traditional, deep-learning
+    and hybrid processing approaches; compares how they handle brightness, contrast, noise and detail within an
+    ISP-oriented taxonomy.
+NTIRE 2025 RGB→RAW:
+  first_published: '2025-06-02'
+  date_source: https://arxiv.org/abs/2506.01947
+  types:
+  - challenge
+  classification_source: https://arxiv.org/abs/2506.01947
+  classification_evidence: To generate smartphone RAW without capture metadata, benchmarks inverse ISP from matching
+    sRGB images; documents the reconstruction dataset, baseline and submitted efficient models for reusable RAW-data
+    synthesis.
+NTIRE 2025 RAW Restoration:
+  first_published: '2025-06-02'
+  date_source: https://arxiv.org/abs/2506.02197
+  types:
+  - challenge
+  classification_source: https://arxiv.org/abs/2506.02197
+  classification_evidence: To benchmark blind sensor-domain restoration, defines RAW denoising/deblurring and 2×
+    Bayer SR tasks under unknown degradations; reviews submitted methods and results for integration into camera
+    pipelines.
+AIM 2025 LL RAW Video:
+  first_published: '2025-08-22'
+  date_source: https://arxiv.org/abs/2508.16830
+  types:
+  - challenge
+  classification_source: https://arxiv.org/abs/2508.16830
+  classification_evidence: To evaluate sensor-specific temporal denoising, provides 756 ten-frame sequences from
+    14 phone sensors with burst-averaged references; ranks Bayer-preserving final-frame outputs using PSNR/SSIM
+    across light/exposure conditions.
+AIM 2025 RAW Denoise:
+  first_published: '2025-10-08'
+  date_source: https://arxiv.org/abs/2510.06601
+  types:
+  - challenge
+  classification_source: https://arxiv.org/abs/2510.06601
+  classification_evidence: To test synthetic-data-driven denoising across cameras, benchmarks real low-light RAW
+    from five DSLRs; compares noise synthesis, architectures and training using both full-reference fidelity and
+    no-reference quality metrics.
+Reference-free ISP Evaluation:
+  first_published: '2026-07-25'
+  date_source: https://arxiv.org/abs/2607.23321
+  types:
+  - evaluation
+  classification_source: https://arxiv.org/abs/2607.23321
+  classification_evidence: To estimate pipeline quality without a clean image, predicts a proxy sRGB reference from
+    output/ISO and computes standard full-reference metrics against it; lightweight LoRA adapts the evaluator when
+    ISP components change.
+LC-ISP:
+  first_published: '2026-11-14'
+  date_source: https://arxiv.org/abs/2611.19284
+  added: '2026-11-26'
+  added_source: https://github.com/RoryLi98/Awesome-Neural-ISP/blob/main/guide/literature-update-2026-11-26.md
+  resources_updated: '2026-11-26'
+  resources_source: https://github.com/CVL-UESTC/LC-ISP
+  types:
+  - dataset
+  - benchmark
+  classification_source: https://arxiv.org/abs/2611.19284
+  classification_evidence: To avoid cross-camera misalignment in paired ISP training, builds 53.9k aligned groups
+    from live and capture streams, including intermediate renderings for modular supervision; a two-stage restoration/enhancement
+    baseline evaluates how these targets support compact RAW-to-sRGB reconstruction across varied scenes.
+ISP IQ Tuning:
+  first_published: '2019-02-24'
+  date_source: https://arxiv.org/abs/1902.09023
+ISP Survey (2023):
+  first_published: '2023-05-19'
+  date_source: https://arxiv.org/abs/2305.11994
+  types:
+  - survey
+  classification_source: https://arxiv.org/abs/2305.11994
+  classification_evidence: To connect learned ISP stages with full pipelines, surveys deep methods for demosaicing,
+    denoising and enhancement alongside end-to-end RAW rendering; compares datasets/results and identifies limitations
+    for future research.
+PQDynamicISP:
+  first_published: '2024-03-15'
+  date_source: https://arxiv.org/abs/2403.10091
+RAW vs RGB Restoration Benchmark:
+  first_published: '2026-09-02'
+  date_source: https://arxiv.org/abs/2609.02831
+  types:
+  - evaluation
+  classification_source: https://arxiv.org/abs/2609.02831
+  classification_evidence: To separate restoration placement from training alignment, compares pre-ISP RAW and post-ISP
+    RGB models across devices, ISPs and noise/blur regimes; shows ISP-aware RGB supervision can outperform generic
+    placement choices.
+MIPI 2022 RGBW Remosaic:
+  first_published: '2022-09-15'
+  date_source: https://arxiv.org/abs/2209.08471
+  types:
+  - challenge
+  classification_source: https://arxiv.org/abs/2209.08471
+  classification_evidence: To convert RGBW sensor measurements into standard Bayer, benchmarks full-resolution remosaicing
+    and denoising; supplies sensor-specific data and compares algorithms under a shared reconstruction protocol.
+MAI 2022 ISP:
+  first_published: '2022-11-07'
+  date_source: https://arxiv.org/abs/2211.03885
+  types:
+  - challenge
+  classification_source: https://arxiv.org/abs/2211.03885
+  classification_evidence: To optimize neural ISP for real phone GPUs, benchmarks TensorFlow Lite models on paired
+    UltraISP data and Snapdragon 8 Gen 1 hardware; reports rendering fidelity alongside measured mobile latency.
+AIM 2020 ISP:
+  first_published: '2020-11-10'
+  date_source: https://arxiv.org/abs/2011.04994
+  types:
+  - challenge
+  classification_source: https://arxiv.org/abs/2011.04994
+  classification_evidence: To benchmark learned phone-to-DSLR rendering, maps Huawei P20 RAW to Canon references
+    and combines fidelity metrics with user-study perception; reviews submitted demosaicing, restoration and color-mapping
+    pipelines.
+MIPI 2024 Few-shot Denoise:
+  first_published: '2024-06-11'
+  date_source: https://arxiv.org/abs/2406.07006
+  types:
+  - challenge
+  classification_source: https://arxiv.org/abs/2406.07006
+  classification_evidence: To reduce camera-calibration data requirements, benchmarks few-shot RAW denoising under
+    a shared challenge protocol; reviews submitted noise modeling, adaptation and reconstruction solutions and their
+    measured results.
+MIPI 2024 Demosaic:
+  first_published: '2024-05-08'
+  date_source: https://arxiv.org/abs/2405.04867
+  types:
+  - challenge
+  classification_source: https://arxiv.org/abs/2405.04867
+  classification_evidence: To evaluate HybridEVS reconstruction with interleaved event pixels, benchmarks RAW-to-color
+    demosaicing solutions and compares their reconstruction strategies; documents a sensor-specific challenge rather
+    than a general image-restoration backbone.
+Small-Pixel Neural ISP:
+  first_published: '2026-06-04'
+  date_source: https://arxiv.org/abs/2606.07675
+  types:
+  - evaluation
+  classification_source: https://arxiv.org/abs/2606.07675
+  classification_evidence: To test whether neural restoration compensates shrinking pixels, simulates a telephoto
+    module at five pixel pitches and compares stagewise versus learned ISP; analyzes residual optical aberrations
+    and low-SNR multiframe recovery.
+MAI 2026 Mobile GPU ISP:
+  first_published: '2026-11-03'
+  date_source: https://arxiv.org/abs/2611.05008
+  added: '2026-11-26'
+  added_source: https://github.com/RoryLi98/Awesome-Neural-ISP/blob/main/guide/literature-update-2026-11-26.md
+  types:
+  - challenge
+  classification_source: https://arxiv.org/abs/2611.05008
+  classification_evidence: To benchmark deployable RAW-to-RGB models, compares challenge submissions trained on
+    Fujifilm UltraISP and measures runtime on Snapdragon 8 Elite Gen 5 and Dimensity 9500 GPUs; documents model
+    designs and the challenge-specific image-quality and latency protocol.
+Classical Bayer Demosaicing Analysis:
+  first_published: '2026-11-16'
+  date_source: https://arxiv.org/abs/2611.20854
+  added: '2026-11-26'
+  added_source: https://github.com/RoryLi98/Awesome-Neural-ISP/blob/main/guide/literature-update-2026-11-26.md
+  types:
+  - evaluation
+  classification_source: https://arxiv.org/abs/2611.20854
+  classification_evidence: To determine when directional demosaicing justifies its cost, compares six classical
+    methods on 80 images from four datasets under controlled mosaicing; relates quality gains to image descriptors
+    and evaluates an interpretable depth-two method-selection tree with leave-one-image-out validation.
+MIPI 2022 Quad Remosaic:
+  first_published: '2022-09-15'
+  date_source: https://arxiv.org/abs/2209.07060
+  types:
+  - challenge
+  classification_source: https://arxiv.org/abs/2209.07060
+  classification_evidence: To reuse Bayer pipelines with Quad sensors, defines full-resolution Quad-to-Bayer interpolation
+    jointly with denoising; contributes sensor data and a common challenge evaluation of submitted remosaicing methods.
+NTIRE 2024 RAW SR:
+  first_published: '2024-04-24'
+  date_source: https://arxiv.org/abs/2404.16223
+  types:
+  - challenge
+  classification_source: https://arxiv.org/abs/2404.16223
+  classification_evidence: To compare blind RAW super-resolution, tasks models with 2× Bayer upscaling under unknown
+    blur/noise; reviews the top submissions using a shared evaluation setup for sensor-domain reconstruction.
+NTIRE 2020 Real Denoising:
+  first_published: '2020-05-08'
+  date_source: https://arxiv.org/abs/2005.04117
+  types:
+  - challenge
+  classification_source: https://arxiv.org/abs/2005.04117
+  classification_evidence: To compare real-noise removal in sensor and display spaces, introduces SIDD+ evaluation
+    data and separate Bayer/sRGB tracks; reviews submitted models under a shared denoising protocol.
+EMOVIS:
+  first_published: '2026-05-04'
+  date_source: https://arxiv.org/abs/2605.03131
+AIM 2022 Reverse ISP:
+  first_published: '2022-10-20'
+  date_source: https://arxiv.org/abs/2210.11153
+  types:
+  - challenge
+  classification_source: https://arxiv.org/abs/2210.11153
+  classification_evidence: To recover sensor-like images from ordinary RGB without metadata, defines two smartphone
+    inverse-ISP tracks; reports baselines and submitted RAW-reconstruction methods for downstream restoration-data
+    generation.
+SGNet (JDD):
+  resources_updated: '2026-11-26'
+  resources_source: https://github.com/laulampaul/sgnet
+  types:
+  - method
+  classification_source: https://openaccess.thecvf.com/content_CVPR_2020/html/Liu_Joint_Demosaicing_and_Denoising_With_Self_Guidance_CVPR_2020_paper.html
+  classification_evidence: To exploit Bayer's denser green sampling, first estimates green and uses it to guide
+    missing-color recovery; density-map guidance handles varying spatial frequencies and extends joint restoration
+    to super-resolution.
+NTIRE 2026 Unpaired ISP:
+  types:
+  - challenge
+  classification_source: https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/html/Perevozchikov_NTIRE_2026_Challenge_on_Learned_Smartphone_ISP_with_Unpaired_Data_CVPRW_2026_paper.html
+  classification_evidence: To benchmark ISP learning without matched captures, introduces UP-ISP with over 900 Pixel
+    6 scenes and a common RAW-to-sRGB protocol; reports the official baseline and competing unpaired training strategies.
+MAI 2025 ISP:
+  types:
+  - challenge
+  classification_source: https://openaccess.thecvf.com/content/CVPR2025W/MAI/html/Ignatov_Learned_Smartphone_ISP_on_Mobile_GPUs_Mobile_AI_2025_Challenge_CVPRW_2025_paper.html
+  classification_evidence: To assess deployable learned smartphone ISP, reviews mobile-GPU RAW-to-RGB challenge
+    methods and their quality/runtime trade-offs; documents the benchmark and competing pipeline designs rather
+    than introducing one standalone model.
+NTIRE 2025 Night:
+  types:
+  - challenge
+  classification_source: https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/html/Ershov_NTIRE_2025_Challenge_on_Night_Photography_Rendering_CVPRW_2025_paper.html
+  classification_evidence: To compare night rendering against a professional-camera reference, captures smartphone/camera
+    pairs through a beam splitter; evaluates objective PSNR/SSIM and viewer similarity scores, documenting the competing
+    neural/conventional pipelines.
+NTIRE 2024 Night:
+  types:
+  - challenge
+  classification_source: https://openaccess.thecvf.com/content/CVPR2024W/NTIRE/html/Ershov_NTIRE_2024_Challenge_on_Night_Photography_Rendering_CVPRW_2024_paper.html
+  classification_evidence: To balance night-photo quality and mobile efficiency, evaluates smartphone RAW rendering
+    by viewer preference and execution time; reports separate quality/efficiency nominations and the top processing
+    pipelines.
+NTIRE 2023 Night:
+  types:
+  - challenge
+  classification_source: https://openaccess.thecvf.com/content/CVPR2023W/NTIRE/html/Shutova_NTIRE_2023_Challenge_on_Night_Photography_Rendering_CVPRW_2023_paper.html
+  classification_evidence: To test night rendering with limited target-sensor data, supplies calibrated color-checker
+    captures instead of a large training set; compares RAW-to-sRGB solutions through viewer and photographer preference
+    rankings.
+NTIRE 2022 Burst SR:
+  types:
+  - challenge
+  classification_source: https://openaccess.thecvf.com/content/CVPR2022W/NTIRE/html/Bhat_NTIRE_2022_Burst_Super-Resolution_Challenge_CVPRW_2022_paper.html
+  classification_evidence: To compare multiframe reconstruction, requires 4× RGB output from noisy RAW bursts, jointly
+    testing denoising/demosaicing/SR; separates pixel-aligned synthetic data from real handheld bursts with approximate
+    DSLR references.
+NTIRE 2022 Night:
+  types:
+  - challenge
+  classification_source: https://openaccess.thecvf.com/content/CVPR2022W/NTIRE/html/Ershov_NTIRE_2022_Challenge_on_Night_Photography_Rendering_CVPRW_2022_paper.html
+  classification_evidence: To assess subjective night rendering, evaluates RAW-to-sRGB outputs using mean viewer
+    opinions followed by professional-photographer ranking; documents thirteen teams' pipelines and their visual-quality
+    results.
+NTIRE 2021 Burst SR:
+  types:
+  - challenge
+  classification_source: https://openaccess.thecvf.com/content/CVPR2021W/NTIRE/html/Bhat_NTIRE_2021_Challenge_on_Burst_Super-Resolution_Methods_and_Results_CVPRW_2021_paper.html
+  classification_evidence: To benchmark 4× reconstruction from noisy RAW bursts, separates synthetic and real-handheld
+    tracks; compares alignment, fusion and reconstruction designs for joint denoising, demosaicing and super-resolution.
+AIM 2019 RAW→RGB:
+  types:
+  - challenge
+  classification_source: https://doi.org/10.1109/ICCVW.2019.00443
+  classification_evidence: To establish real smartphone-to-DSLR ISP evaluation, benchmarks RAW-to-RGB reconstruction
+    combining demosaicing, denoising and color rendering; documents participating solutions and fidelity/perceptual
+    results on cross-camera data.
+NTIRE 2019 Real Denoising:
+  types:
+  - challenge
+  classification_source: https://openaccess.thecvf.com/content_CVPRW_2019/html/NTIRE/Abdelhamed_NTIRE_2019_Challenge_on_Real_Image_Denoising_Methods_and_Results_CVPRW_2019_paper.html
+  classification_evidence: To evaluate real smartphone denoising consistently, defines SIDD-based RAW and sRGB tracks;
+    compares submitted networks and training strategies using common test images and quantitative reconstruction
+    metrics.
+SIDD:
+  types:
+  - dataset
+  classification_source: https://openaccess.thecvf.com/content_cvpr_2018/html/Abdelhamed_A_High-Quality_Denoising_CVPR_2018_paper.html
+  classification_evidence: To benchmark real smartphone denoising with reliable references, develops a systematic
+    clean-ground-truth estimation procedure and collects about 30,000 noisy images from five phones and ten scenes;
+    supplies RAW/sRGB evaluation data.
+LSMI:
+  types:
+  - dataset
+  classification_source: https://openaccess.thecvf.com/content/ICCV2021/html/Kim_Large_Scale_Multi-Illuminant_LSMI_Dataset_for_Developing_White_Balance_Algorithm_ICCV_2021_paper.html
+  classification_evidence: To provide real mixed-light supervision, captures 7,486 images across cameras/scenes
+    and derives illumination truth from different light combinations; benchmarks per-pixel neural white balance
+    against patchwise processing.
+  subtopics:
+  - mixed-light
+RAOD / ROD:
+  types:
+  - dataset
+  - benchmark
+  classification_source: https://openaccess.thecvf.com/content/CVPR2023/html/Xu_Toward_RAW_Object_Detection_A_New_Benchmark_and_a_New_CVPR_2023_paper.html
+  classification_evidence: To exploit HDR sensor information for detection, introduces the ROD RAW benchmark and
+    learns image-adaptive dynamic-range adjustment jointly with a detector; analyzes effects of texture and pixel
+    distributions.
+LiteISPNet:
+  types:
+  - method
+  classification_source: https://openaccess.thecvf.com/content/ICCV2021/html/Zhang_Learning_RAW-to-sRGB_Mappings_With_Inaccurately_Aligned_Supervision_ICCV_2021_paper.html
+  classification_evidence: To align cross-camera supervision despite color mismatch, jointly learns RAW-to-sRGB
+    mapping and alignment; a target-guided global color module changes colors without moving pixels, enabling effective
+    training of a lightweight ISP backbone.
+DRIFT:
+  types:
+  - method
+  classification_source: https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/html/Majee_DRIFT_Deep_Restoration_ISP_Fusion_and_Tone-mapping_CVPRW_2026_paper.html
+  classification_evidence: To combine mobile multi-frame restoration with controllable tone rendering, a perceptually
+    trained MFP network aligns, denoises, demosaics and super-resolves RAW bursts; a separate tone-mapping network
+    provides reference-consistent, tunable high-resolution output.
+CtrlISP:
+  types:
+  - method
+  classification_source: https://openaccess.thecvf.com/content/CVPR2026F/html/Zhang_CtrlISP_Rescuing_Low-Light_RAW_Images_via_Controllable_Neural_ISP_CVPRF_2026_paper.html
+  classification_evidence: 'To make extreme-low-light enhancement user-controllable, cascades differentiable ISP
+    modules: DenoiseNet uses spatial interaction and guidance against dark-shading noise, while ColorNet predicts
+    rendering parameters for adaptive color, brightness and style adjustment.'
+DM-or-DN First:
+  types:
+  - survey
+  - evaluation
+  classification_source: https://openaccess.thecvf.com/content_CVPRW_2020/html/w31/Jin_A_Review_of_an_Old_Dilemma_Demosaicking_First_or_Denoising_CVPRW_2020_paper.html
+  classification_evidence: To resolve restoration-order choices, reviews and benchmarks noisy-mosaic pipelines and
+    analyzes demosaiced noise; specifies how classic denoisers must be adapted when demosaicing precedes denoising.
+Self-Supervised Burst SR:
+  subtopics:
+  - burst-sr
+  classification_source: https://openaccess.thecvf.com/content/ICCV2023/html/Bhat_Self-Supervised_Burst_Super-Resolution_ICCV_2023_paper.html
+  classification_evidence: To train without high-resolution references, uses a learned forward imaging model to
+    supervise reconstruction from only noisy low-resolution bursts; exploits aliased high frequencies and accommodates
+    dynamic motion in real captures.
+DBSR:
+  subtopics:
+  - burst-sr
+  classification_source: https://openaccess.thecvf.com/content/CVPR2021/html/Bhat_Deep_Burst_Super-Resolution_CVPR_2021_paper.html
+  classification_evidence: To learn multiframe RAW zoom, aligns noisy frames with optical flow and fuses them with
+    attention before denoised RGB upsampling; contributes BurstSR smartphone bursts paired with DSLR high-resolution
+    references.
+EBSR:
+  subtopics:
+  - burst-sr
+  classification_source: https://openaccess.thecvf.com/content/CVPR2021W/NTIRE/html/Luo_EBSR_Feature_Enhanced_Burst_Super-Resolution_With_Deformable_Alignment_CVPRW_2021_paper.html
+  classification_evidence: To align and reconstruct burst textures, combines feature-enhanced pyramid deformable
+    alignment, cross-nonlocal fusion and long-range concatenation reconstruction; cascading residual paths improve
+    information flow across stages.
+Lucas-Kanade Reloaded:
+  subtopics:
+  - burst-sr
+  classification_source: https://openaccess.thecvf.com/content/ICCV2021/html/Lecouat_Lucas-Kanade_Reloaded_End-to-End_Super-Resolution_From_Raw_Image_Bursts_ICCV_2021_paper.html
+  classification_evidence: To align bursts with subpixel precision while retaining physical interpretation, embeds
+    learnable Lucas–Kanade registration and an image prior in an end-to-end RAW reconstruction algorithm; exploits
+    aliasing as super-resolution information.
+BPN:
+  subtopics:
+  - burst-denoise
+  classification_source: https://openaccess.thecvf.com/content_CVPR_2020/html/Xia_Basis_Prediction_Networks_for_Effective_Burst_Denoising_With_Large_Kernels_CVPR_2020_paper.html
+  classification_evidence: To use large burst-denoising kernels efficiently, predicts a shared set of global basis
+    kernels and pixel-specific mixing coefficients; low-dimensional kernel factorization exploits spatiotemporal
+    self-similarity without dense per-pixel kernel tensors.
+Decoupled Burst Denoising:
+  subtopics:
+  - burst-denoise
+  classification_source: https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/4913_ECCV_2020_paper.php
+  classification_evidence: To avoid entangling motion estimation with sensor noise, designs a multiframe CNN that
+    learns motion and noise statistics separately; evaluates the decoupled fusion scheme on synthetic and real dynamic
+    RAW sequences.
+TSWT Burst:
+  subtopics:
+  - burst-denoise
+  classification_source: https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/1848_ECCV_2020_paper.php
+  classification_evidence: To support variable-length burst denoising cheaply, shifts wavelet-derived temporal features;
+    high-frequency bands preserve local detail while low-frequency bands carry structure, trained with realistic
+    sensor noise for deployment.
+Single-Shot HDR Demosaic:
+  subtopics:
+  - single-shot-hdr
+  classification_source: https://openaccess.thecvf.com/content/ICCV2023/html/Kim_Joint_Demosaicing_and_Deghosting_of_Time-Varying_Exposures_for_Single-Shot_HDR_ICCV_2023_paper.html
+  classification_evidence: To combine time-varying Quad-Bayer exposures without ghosting, extracts mosaicked exposure
+    features and registers spatial/color displacements with a multiscale Transformer; contributes matching sensor-pattern
+    data for joint HDR demosaicing.
+Single-Frame HDR ISP:
+  subtopics:
+  - single-shot-hdr
+  classification_source: https://openaccess.thecvf.com/content/WACV2023/html/Dinh_End-to-End_Single-Frame_Image_Signal_Processing_for_High_Dynamic_Range_Scenes_WACV_2023_paper.html
+  classification_evidence: To render shadows and highlights without burst capture, trains a single-frame Bayer ISP
+    against multi-frame-merged targets; multi-head mixtures handle brightness and camera color settings using supervised,
+    unsupervised and adversarial losses.
+Metric-Learning Illuminant:
+  subtopics:
+  - illuminant-estimation
+  classification_source: https://openaccess.thecvf.com/content_CVPR_2020/html/Xu_End-to-End_Illuminant_Estimation_Based_on_Deep_Metric_Learning_CVPR_2020_paper.html
+  classification_evidence: To make illuminant features less sensitive to scene appearance, trains an illuminant-guided
+    triplet network jointly with regression; groups lighting-consistent samples without a separate illuminant-classification
+    stage.

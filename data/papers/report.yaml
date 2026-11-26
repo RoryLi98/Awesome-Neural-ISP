@@ -1,3 +1,22 @@
+- name: Classical Bayer Demosaicing Analysis
+  title: When Is the Expensive Method Worth It? A Content-Driven Analysis of Classical Bayer Demosaicing
+  venue: arXiv
+  year: 2026
+  paper: https://arxiv.org/abs/2611.20854
+  status: no-code
+  tldr: To determine when directional demosaicing justifies its cost, compares six classical methods on 80 images
+    from four datasets under controlled mosaicing; relates quality gains to image descriptors and evaluates an interpretable
+    depth-two method-selection tree with leave-one-image-out validation.
+- name: MAI 2026 Mobile GPU ISP
+  title: 'Learned Smartphone ISP on Mobile GPUs: Mobile AI 2026 Challenge Report'
+  venue: arXiv
+  year: 2026
+  paper: https://arxiv.org/abs/2611.05008
+  status: no-code
+  tldr: To benchmark deployable RAW-to-RGB models, compares challenge submissions trained on Fujifilm UltraISP and
+    measures runtime on Snapdragon 8 Elite Gen 5 and Dimensity 9500 GPUs; documents model designs and the challenge-specific
+    image-quality and latency protocol.
+  note: The linked MAI conversion workshop repository is tooling, not a verified release of the reported ISP models.
 - name: NTIRE 2026 Unpaired ISP
   title: 'NTIRE 2026 Challenge on Learned Smartphone ISP with Unpaired Data: Methods and Results'
   venue: CVPRW

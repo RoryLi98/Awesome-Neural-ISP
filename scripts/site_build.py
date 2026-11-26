@@ -334,6 +334,48 @@ UI = {'en': {'skip': 'Skip to the library',
            'venuePreprints': '预印本',
            'venueOther': '其他发表场所'}}
 
+UI['en'].update({
+    'newest': 'First published', 'recentAdded': 'Recently added', 'recentResources': 'Resource updates',
+    'browseTask': 'Research task', 'anyTask': 'All tasks', 'type': 'Publication type', 'anyType': 'All publication types',
+    'subtopic': 'Subtopic', 'anySubtopic': 'All subtopics', 'compact': 'Compact', 'reading': 'Reading',
+    'displayMode': 'Reading mode', 'readMore': 'Read details', 'readLess': 'Close details',
+    'paperLink': 'Paper', 'citation': 'BibTeX', 'share': 'Share', 'save': 'Save', 'saved': 'Saved',
+    'savedList': 'Reading list', 'exportBib': 'Export BibTeX', 'copy': 'Copy', 'copied': 'Copied',
+    'copyHelp': 'Copy the selected text manually if clipboard access is unavailable.', 'close': 'Close',
+    'exportNote': 'Only entries with source-backed citations are exported.', 'exported': 'Citations exported',
+    'noCitations': 'No source-backed citations in this selection.', 'storageUnavailable': 'Saving is unavailable; this reading list lasts for this visit only.',
+    'coverageLabel': 'Annotated', 'coverageHelp': 'Tag filters search annotated records only. Missing annotations do not mean a property is absent.',
+    'sortHelp': 'First arXiv submission date where known; otherwise publication year. Added and resource-update dates are recorded separately.',
+    'eventHelp': 'Showing recorded catalog events; earlier events may not have been tracked.',
+    'firstPublished': 'First published', 'addedDate': 'Added', 'resourcesDate': 'Resource update recorded',
+    'linkedPapers': 'Related publications', 'allLinkedPapers': 'View related publications',
+    'datasetFilter': 'Dataset', 'anyDataset': 'All datasets', 'collectionFilter': 'Collection', 'anyCollection': 'All collections',
+    'localList': 'Saved in this browser, shared between languages.', 'showingSaved': 'Saved publications',
+    'typeUnknown': 'Type not annotated', 'citationSource': 'Citation source', 'moreResources': 'Weights & resources',
+    'browserRevision': 'Browsing, chronology & classification notes',
+})
+UI['zh-CN'].update({
+    'newest': '首次发表时间', 'recentAdded': '最近收录', 'recentResources': '代码／权重更新',
+    'browseTask': '研究任务', 'anyTask': '全部任务', 'type': '文献类型', 'anyType': '全部文献类型',
+    'subtopic': '子方向', 'anySubtopic': '全部子方向', 'compact': '紧凑', 'reading': '阅读',
+    'displayMode': '阅读模式', 'readMore': '展开详情', 'readLess': '收起详情',
+    'paperLink': '论文', 'citation': 'BibTeX', 'share': '分享', 'save': '收藏', 'saved': '已收藏',
+    'savedList': '待读清单', 'exportBib': '导出 BibTeX', 'copy': '复制', 'copied': '已复制',
+    'copyHelp': '若无法访问剪贴板，可手动复制下方已选文本。', 'close': '关闭',
+    'exportNote': '仅导出有来源引文的条目。', 'exported': '已导出的引文数',
+    'noCitations': '当前选择中没有已核实来源的引文。', 'storageUnavailable': '浏览器无法保存收藏，本次待读清单仅在当前访问期间有效。',
+    'coverageLabel': '已标注', 'coverageHelp': '标签筛选仅检索已标注记录；未标注不代表不具备该属性。',
+    'sortHelp': '优先使用已知的 arXiv 首次投稿日期，缺失时按发表年份；收录和资源更新日期单独记录。',
+    'eventHelp': '仅显示已记录的目录更新事件；较早的事件可能尚未追踪。',
+    'firstPublished': '首次发表', 'addedDate': '收录日期', 'resourcesDate': '资源更新记录',
+    'linkedPapers': '关联文献', 'allLinkedPapers': '查看关联文献',
+    'datasetFilter': '数据集', 'anyDataset': '全部数据集', 'collectionFilter': '专题', 'anyCollection': '全部专题',
+    'localList': '收藏保存在当前浏览器，中英文页面共用。', 'showingSaved': '已收藏文献',
+    'typeUnknown': '文献类型尚未标注', 'citationSource': '引文来源', 'moreResources': '权重与资源',
+    'browserRevision': '浏览、时间排序与分类修订说明',
+})
+
+
 def site(d, lang='en'):
     cfg = d['config']
     ui = UI[lang]
@@ -343,20 +385,26 @@ def site(d, lang='en'):
     status = {'weights': 'W', 'weights-in-repo': 'R', 'code': 'C', 'unofficial': 'U', 'coming-soon': 'S', 'no-code': 'N'}
     for cat, p in all_papers(d):
         meta = d['research'].get(p['name'], {})
+        catalog = d['catalog'].get(p['name'], {})
         implementations = [dict(n=r['name'], s=r['tldr'], g=r.get('code', '')) for r in p.get('implementations', [])]
         ps.append(dict(id=paper_id(p), n=p['name'], t=p['title'], en=p.get('original_title', ''), ens=p.get('original_tldr', ''),
                        v=p['venue'], vk=venue_id(p['venue']), y=p['year'], c=cat['id'], s=display_summary(p, meta, lang), p=p['paper'],
                        g=next((r['code'] for r in resources(p) if r.get('code')), ''), st=status[release_status(p)], hw=has_weights(p), w=weights(p),
                        note=display_note(p.get('note', '')), impl=implementations,
                        facets={key: meta.get(key, []) for key in ('architecture','supervision','signal','control')},
-                       collections=meta.get('collections', []), ds=meta.get('datasets', [])))
+                       collections=meta.get('collections', []), ds=meta.get('datasets', []), short=p['tldr'],
+                       published=catalog.get('first_published', ''), added=catalog.get('added', ''),
+                       updated=catalog.get('resources_updated', ''), types=catalog.get('types', []),
+                       subtopics=catalog.get('subtopics', []), bib=meta.get('bibtex', ''),
+                       bibSource=meta.get('bibtex_source', ''), dateSource=catalog.get('date_source', '')))
     facets = {key: dict(label=f['label'][lang], values={v:labels[lang] for v,labels in f['values'].items()}) for key,f in d['facets'].items()}
     venue_counts = Counter(venue_name(p['venue']) for _,p in all_papers(d))
     venue_priority = ['CVPR', 'ICCV', 'ECCV', 'WACV', 'BMVC', 'ACCV', 'NeurIPS', 'ICLR', 'AAAI', 'ACM MM', 'SIGGRAPH', 'SIGGRAPH Asia']
     venues = [dict(id=venue_id(v), title=v, group=venue_group(v), count=n) for v,n in sorted(
         venue_counts.items(), key=lambda row: (venue_priority.index(row[0]) if row[0] in venue_priority else len(venue_priority), -row[1], row[0]))]
     payload = dict(papers=ps, categories=d['categories'] + [dict(c, kind='collection') for c in d['collections']],
-                   navigation=[dict(id=g['id'], label=g['label'][lang], topics=g['topics']) for g in d['navigation']],
+                   navigation=[dict(id=g['id'], kind=g['kind'], label=g['label'][lang], topics=g['topics']) for g in d['navigation']],
+                   taxonomy={key: {v: labels[lang] for v, labels in values.items()} for key, values in d['taxonomy'].items()},
                    venues=venues, facets=facets, datasets=d['datasets'], tools=d['tools'], trends=d['trends'], resources=d['resources'])
     counts = dict(NP=len(ps), NCODE=sum(has_code(p) for _,p in all_papers(d)), NW=sum(has_weights(p) for _,p in all_papers(d)), ND=len(d['datasets']))
     data_json = json.dumps(payload, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c')
@@ -366,15 +414,17 @@ def site(d, lang='en'):
                     'REPO': repo, 'GUIDE': f'{repo}/blob/main/guide/isp-101{suffix}.md',
                     'CONTRIBUTE': f'{repo}/blob/main/CONTRIBUTING{suffix}.md',
                     'README': f'{repo}/blob/main/README{suffix}.md',
-                    'LOG': f'{repo}/blob/main/guide/literature-update-2026-10-28.md',
+                    'LOG': f"{repo}/blob/main/{cfg['literature_log']}",
                     'CHECKED': cfg['checked'], 'UPDATED': cfg.get('literature_updated', cfg['checked']),
                     'SUMMARY_UPDATED': cfg['summary_updated'], 'TAXONOMY_UPDATED': cfg['taxonomy_updated'],
                     'TAXONOMY_LOG': f'{repo}/blob/main/guide/classification-2026-11-05{suffix}.md',
                     'SUMMARY_LOG': f'{repo}/blob/main/guide/summary-revision-2026-11-05.md',
+                    'BROWSING_LOG': f'{repo}/blob/main/guide/browser-revision-2026-11-26.md',
                     'ALT': 'index.html' if suffix else 'zh-CN.html',
                     'DATA': data_json, 'UI': ui_json,
                     'STYLE': (ROOT / 'scripts/site_style.css').read_text(encoding='utf-8'),
-                    'SCRIPT': (ROOT / 'scripts/site_script.js').read_text(encoding='utf-8')}
+                    'SCRIPT': (ROOT / 'scripts/site_logic.js').read_text(encoding='utf-8') + '\n' +
+                              (ROOT / 'scripts/site_script.js').read_text(encoding='utf-8')}
     template = (ROOT / 'scripts/site_template.html').read_text(encoding='utf-8')
     return re.sub(r'__([A-Za-z][A-Za-z0-9_]*)__',
                   lambda m: replacements[m[1]] if m[1] in ('DATA', 'UI', 'STYLE', 'SCRIPT') else html.escape(replacements[m[1]], quote=True), template)

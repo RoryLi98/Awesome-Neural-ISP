@@ -159,4 +159,16 @@ Use `summary_updated` and `taxonomy_updated` for those revisions; keep `literatu
 
 Longer website abstracts may be provided in `data/research.yaml` as `summary.en` and `summary.zh-CN`, with a `summary_source` primary-source URL. Explain each technical mechanism in accessible prose and keep the two languages factually aligned. The website uses these in place of the compact `tldr`; otherwise it integrates existing challenge/method/contribution notes, then falls back to `tldr`. Audit dates remain in source records, not in individual cards.
 
-`data/navigation.yaml` defines the four bilingual sidebar groups. Include every primary task and cross-task view exactly once; grouping does not change paper assignments. Venue filtering uses the stored `venue` field: keep main conferences, Workshops, Findings, journals and preprints accurate and distinct. `scripts/site_build.py` normalizes known label variants for multi-selection while preserving the original venue on cards.
+`data/navigation.yaml` defines bilingual sidebar groups for tasks, cross-task collections and general references. Include every primary task and cross-task view exactly once; grouping does not change paper assignments. Venue filtering uses the stored `venue` field: keep main conferences, Workshops, Findings, journals and preprints accurate and distinct. `scripts/site_build.py` normalizes known label variants for multi-selection while preserving the original venue on cards.
+
+### Browsing metadata and checks
+
+`data/navigation.yaml` now separates task groups, cross-task collections and general reference reports with `kind: tasks`, `collections` or `reference`. Keep collections out of task groups. Dataset papers retain their task classification: for example, LC-ISP is end-to-end ISP with independent dataset/benchmark type annotations.
+
+`data/catalog.yaml` stores source-backed `first_published`, `added` and `resources_updated` dates. Use a complete ISO date and the corresponding `date_source`, `added_source` or `resources_source` URL. First-publication dates imported from arXiv mean its first submission, not conference publication or latest revision. Omit unknown dates; never substitute a checking date or migration date. Only tracked events appear in the recent-addition/resource-update views.
+
+Publication `types` and `subtopics` use the bilingual vocabulary in `data/taxonomy.yaml`, with `classification_source` and `classification_evidence` on each annotated record. Types can overlap (a paper may introduce both a dataset and benchmark). Missing annotations mean not reviewed. Keep these independent of primary tasks and architectural component tags; do not infer a whole-model backbone from an auxiliary component.
+
+The website embeds citations from `data/research.yaml`, offers compact/reading modes, browser-local saved papers, source-backed BibTeX export and dataset-to-paper links. Keep shared URLs independent of filters that could hide the target. Local storage and clipboard failures must preserve ordinary browsing and manual citation copying.
+
+After changing browsing logic, also run `node --test scripts/check_site_logic.cjs` and check desktop/mobile layouts, filtering, language switching, saved papers and citation export. See [the browsing revision](guide/browser-revision-2026-11-26.md).

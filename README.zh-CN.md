@@ -10,11 +10,11 @@
 
 这份目录覆盖完整神经 ISP、RAW 图像复原、颜色与色调处理、可控渲染、逆向 ISP、机器视觉成像与参数调优。每篇论文记录公开代码和预训练权重状态，权重链接以官方仓库为依据。中文标题为阅读辅助译名，同时保留正式英文标题与方法名，便于检索和引用。
 
-目前共 **417 篇独立文献**，其中 **206 篇有公开代码**（含非官方实现），**133 篇提供预训练权重**，另有 **29 个数据集**。每篇文献仅归入一个任务主分类，可控与移动端 / 高效 ISP 作为跨任务专题；两个参赛实现合并于对应报告下，不重复计数。
+目前共 **425 篇独立文献**，其中 **211 篇有公开代码**（含非官方实现），**136 篇提供预训练权重**，另有 **32 个数据集**。每篇文献仅归入一个任务主分类，可控与移动端 / 高效 ISP 作为跨任务专题；两个参赛实现合并于对应报告下，不重复计数。
 
 代码与权重统计包含明确标识的第三方实现；当前权重索引中有 1 篇属于此情况。
 
-文献更新：**2026-10-28**；最近一次全面代码与权重链接核验：**2026-10-11**。新增条目另行核验，详见[来源与更新记录](guide/literature-update-2026-10-28.md)。
+文献更新：**2026-11-26**；最近一次全面代码与权重链接核验：**2026-10-11**。新增条目另行核验，详见[来源与更新记录](guide/literature-update-2026-11-26.md)。
 
 摘要修订：**2026-11-05**；分类复核：**2026-11-05**。详见[分类规则与完整审计](guide/classification-2026-11-05.zh-CN.md)和[摘要修订记录](guide/summary-revision-2026-11-05.md)。
 
@@ -26,21 +26,21 @@
 - [研究脉络](#研究脉络)
 - [跨任务专题](#跨任务专题)
 - [论文](#论文)
-  - [端到端 RAW→sRGB](#端到端-rawsrgb)（35 篇，13 篇有权重）
+  - [端到端 RAW→sRGB](#端到端-rawsrgb)（37 篇，13 篇有权重）
   - [RAW 去噪与噪声建模](#raw-去噪与噪声建模)（28 篇，13 篇有权重）
   - [弱光成像与曝光校正](#弱光成像与曝光校正)（35 篇，11 篇有权重）
   - [去马赛克与重马赛克](#去马赛克与重马赛克)（32 篇，8 篇有权重）
   - [RAW 去模糊与其他复原](#raw-去模糊与其他复原)（14 篇，3 篇有权重）
   - [RAW 超分辨率与重采样](#raw-超分辨率与重采样)（11 篇，2 篇有权重）
-  - [连拍融合与 HDR 成像](#连拍融合与-hdr-成像)（42 篇，13 篇有权重）
+  - [连拍融合与 HDR 成像](#连拍融合与-hdr-成像)（43 篇，15 篇有权重）
   - [RAW 视频](#raw-视频)（20 篇，9 篇有权重）
   - [白平衡与颜色恒常性](#白平衡与颜色恒常性)（52 篇，19 篇有权重）
   - [颜色校正、色调与修图](#颜色校正色调与修图)（17 篇，13 篇有权重）
   - [逆向 ISP 与 RAW 合成](#逆向-isp-与-raw-合成)（32 篇，9 篇有权重）
-  - [RAW 压缩与联合编码](#raw-压缩与联合编码)（8 篇，3 篇有权重）
-  - [面向机器视觉的 ISP](#面向机器视觉的-isp)（45 篇，13 篇有权重）
+  - [RAW 压缩与联合编码](#raw-压缩与联合编码)（9 篇，4 篇有权重）
+  - [面向机器视觉的 ISP](#面向机器视觉的-isp)（47 篇，13 篇有权重）
   - [ISP 参数与管线优化](#isp-参数与管线优化)（16 篇，1 篇有权重）
-  - [挑战报告、综述与评测](#挑战报告综述与评测)（30 篇，3 篇有权重）
+  - [挑战报告、综述与评测](#挑战报告综述与评测)（32 篇，3 篇有权重）
 - [数据集](#数据集)
 - [工具与开源 ISP](#工具与开源-isp)
 - [学习资料](#学习资料)
@@ -104,8 +104,10 @@ flowchart LR
 - [An Extensible and Lightweight Unified Architecture for Demosaicing Pixel-bin Image Sensors](https://arxiv.org/abs/2606.13136) — 2026 · 去马赛克 / 重马赛克
 - [Binarized High-Efficiency RAW Video Restoration and Beyond](https://arxiv.org/abs/2608.16756) — 2026 · RAW 视频
 - [DRIFT: Deep Restoration, ISP Fusion, and Tone-mapping](https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/html/Majee_DRIFT_Deep_Restoration_ISP_Fusion_and_Tone-mapping_CVPRW_2026_paper.html) — 2026 · 连拍 / HDR · 用户参数, 参考 / 风格
+- [Edge-Efficient Joint RAW Image Compression and Restoration for Smart Wearable Devices](https://arxiv.org/abs/2611.24805) — 2026 · RAW 压缩
 - [Efficient Real-Time Raw-to-Raw Denoising for Extreme Low-Light Ultra HD Video on Mobile Devices](https://openaccess.thecvf.com/content/CVPR2026/html/Pochimireddy_Efficient_Real-Time_Raw-to-Raw_Denoising_for_Extreme_Low-Light_Ultra_HD_Video_CVPR_2026_paper.html) — 2026 · RAW 视频
 - [Freeze the Structure, Free the Color: Fourier-Domain Training for Unpaired Smartphone ISP](https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/html/Kim_Freeze_the_Structure_Free_the_Color_Fourier-Domain_Training_for_Unpaired_CVPRW_2026_paper.html) — 2026 · 端到端 ISP
+- [Learned Smartphone ISP on Mobile GPUs: Mobile AI 2026 Challenge Report](https://arxiv.org/abs/2611.05008) — 2026 · 报告 / 综述 / 评测
 - [Lightweight Unpaired Smartphone ISP Transfer with Semantic Pseudo-Pairing](https://arxiv.org/abs/2605.07495) — 2026 · 端到端 ISP
 - [Binarized Mamba-Transformer for Lightweight Quad Bayer HybridEVS Demosaicing](https://arxiv.org/abs/2503.16134) — 2025 · 去马赛克 / 重马赛克
 - [Learned Lightweight Smartphone ISP with Unpaired Data](https://arxiv.org/abs/2505.10420) — 2025 · 端到端 ISP
@@ -158,16 +160,18 @@ flowchart LR
 | **[Replacing Mobile Camera ISP with a Single Deep Learning Model](https://arxiv.org/abs/2002.05509)**<br><sub>以单个深度学习模型替代移动相机 ISP</sub><br><sub>针对手工调节手机 ISP 各阶段的复杂性，使用逐层训练的金字塔 CNN 从手机 RAW 直接重建单反风格 RGB，联合学习复原与渲染，并发布含一万组图像对的 ZRR 数据集。 <i>备注：PyTorch 版本位于 aiff22/PyNET-PyTorch；训练还需要 VGG-19。</i></sub> | CVPRW 2020 | [代码](https://github.com/aiff22/PyNET)<br><sub>TensorFlow / PyTorch</sub> | [PyNET_pretrained.zip（TensorFlow）](https://download.ai-benchmark.com/s/C4a3C5WxB8p2my8/download/PyNET_pretrained.zip)<br>[pynet_level_0.pth（PyTorch 版本）](https://download.ai-benchmark.com/s/A5wkJNztkpex8T4/download/pynet_level_0.pth) |
 | **[W-Net: Two-stage U-Net with misaligned data for raw-to-RGB mapping](https://arxiv.org/abs/1911.08656)**<br><sub>W-Net：利用错位数据完成 RAW 到 RGB 映射的两阶段 U-Net</sub><br><sub>针对跨相机训练对配准不准且缺少元数据的问题，串联两个 U-Net，并设计对错位较不敏感、对颜色更敏感的损失；通过不同损失训练模型的集成完成 RAW-to-RGB 重建。</sub> | ICCVW (AIM) 2019 | [代码](https://github.com/khuhm/W-Net) | [预训练模型（Google Drive）](https://drive.google.com/drive/folders/1eH_prE7EWEUqxJes5IfHTdsFyqP64o7w?usp=sharing) |
 
-**仅有代码或尚未公开（22）**
+**仅有代码或尚未公开（24）**
 
 | 论文 | 发表信息 | 代码 |
 |:--|:--|:--|
+| **[LC-ISP Benchmark: Learning Advanced ISP with Live and Capture Streams](https://arxiv.org/abs/2611.19284)**<br><sub>LC-ISP 基准：利用实时预览与拍摄数据流学习高级 ISP</sub><br><sub>针对跨相机采集导致 ISP 配对数据错位的问题，利用实时预览与拍摄数据流建立约 5.39 万组对齐数据，并提供中间结果用于模块监督；以两阶段复原与增强基线评测这些监督目标如何支持多场景轻量 RAW 到 sRGB 重建。 <i>备注：已发布训练与评测代码，未找到基线检查点；公开数据已重新划分，应使用发布的划分文件。</i></sub> | arXiv 2026 | [代码](https://github.com/CVL-UESTC/LC-ISP)<br><sub>PyTorch</sub> |
 | **[RGB-Event ISP: The Dataset and Benchmark](https://arxiv.org/abs/2501.19129)**<br><sub>RGB-Event ISP：数据集与基准</sub><br><sub>针对事件引导 ISP 缺乏数据与评测基准的问题，采集覆盖 24 个场景的 3,373 组像素对齐 RAW/事件数据，提供以色卡为参考的传统管线、神经 ISP 基线和事件引导模型，用于分析事件信息的作用。 <i>备注：数据集位于 Hugging Face 的 yunfanlu/RGB-Event-ISP-Dataset 及百度网盘；仅限非商业研究用途。</i></sub> | ICLR 2025 | [代码](https://github.com/yunfanLu/RGB-Event-ISP) |
 | **[Enhancing RAW-to-sRGB with Decoupled Style Structure in Fourier Domain](https://arxiv.org/abs/2401.02161)**<br><sub>在傅里叶域解耦风格与结构以增强 RAW 到 sRGB 映射</sub><br><sub>针对手机 RAW 与单反 RGB 在颜色和空间结构上的差异，采用相位增强、幅度细化和颜色适配三个子网络，在傅里叶域分别优化结构与外观后再融合，减轻共享表征的任务冲突。 <i>备注：README 明确说明不会发布模型检查点，需要自行训练。</i></sub> | AAAI 2024 | [代码](https://github.com/alexhe101/FourierISP)<br><sub>PyTorch</sub> |
 | **[SYENet: A Simple Yet Effective Network for Multiple Low-Level Vision Tasks with Real-time Performance on Mobile Device](https://openaccess.thecvf.com/content/ICCV2023/html/Gou_SYENet_A_Simple_Yet_Effective_Network_for_Multiple_Low-Level_Vision_ICCV_2023_paper.html)**<br><sub>SYENet：在移动设备上实时执行多种低层视觉任务的简洁高效网络</sub><br><sub>针对移动端多种低层视觉任务难以统一且计算量大的问题，以二次连接单元融合两个非对称分支，并设计回归焦点损失；约六千参数的架构可用于 ISP、低光增强和超分辨率。 <i>备注：README 说明了加载预训练模型的参数，但未找到权重下载链接；提供 ONNX 导出脚本。</i></sub> | ICCV 2023 | [代码](https://github.com/sanechips-multimedia/syenet)<br><sub>PyTorch</sub> |
 | **[PyNet-V2 Mobile: Efficient On-Device Photo Processing With Neural Networks](https://arxiv.org/abs/2211.06263)**<br><sub>PyNet-V2 Mobile：利用神经网络进行高效端侧照片处理</sub><br><sub>针对高分辨率神经 ISP 难以在手机运行的问题，按移动算子与加速器约束重新设计 CNN，在 UltraISP 数据上评估 12MP RAW 渲染，并报告手机及 NPU/APU 的实际推理时延。 <i>备注：README 中预训练模型的 Google Drive 链接返回 404（核验日期：2026-10-11）。</i></sub> | ICPR 2022 | [代码](https://github.com/gmalivenko/PyNET-v2)<br><sub>TensorFlow / Keras</sub> |
 | **[CameraNet: A Two-Stage Framework for Effective Camera ISP Learning](https://arxiv.org/abs/1908.01481)**<br><sub>CameraNet：高效相机 ISP 学习的两阶段框架</sub><br><sub>针对复原保真度与外观增强目标不一致的问题，将 ISP 拆成分别监督、渐进训练的两个 CNN 模块：先恢复传感器图像，再学习颜色和外观增强，降低单网络同时处理多任务的训练难度。 <i>备注：官方代码基于 TensorFlow 1.15；README 仅提供 HDR+／SID 预处理数据，未找到权重链接。</i></sub> | IEEE TIP 2019 | [代码](https://github.com/zhetongliang/CameraNet_official)<br><sub>TensorFlow</sub> |
 | **[HighEr-Resolution Network for Image Demosaicing and Enhancing](https://arxiv.org/abs/1911.08098)**<br><sub>用于图像去马赛克与增强的高分辨率网络</sub><br><sub>针对高分辨率图块训练显存占用大且不稳定的问题，以高低分辨率双路径融合局部多尺度特征与全局信息，并采用渐进训练稳定优化，实现联合去马赛克与增强。 <i>备注：README 中挑战权重 114.pth／115.pth 的两个 OneDrive 链接均返回 404（核验日期：2026-10-11）。</i></sub> | ICCVW (AIM) 2019 | [代码](https://github.com/MKFMIKU/RAW2RGBNet)<br><sub>PyTorch</sub> |
+| **[LG-FiLM: Local-Global Mixture-of-Experts Modulation for RAW-to-RGB Reconstruction](https://arxiv.org/abs/2611.25639)**<br><sub>LG-FiLM：用于 RAW 到 RGB 重建的局部–全局混合专家调制</sub><br><sub>针对 RAW 渲染随场景变化的去噪、颜色和色调需求，在共享编码器–解码器瓶颈插入轻量仿射混合专家；由局部邻域及全局场景描述预测专家缩放、偏移和混合权重，在同一重建路径中调整处理方式。</sub> | arXiv 2026 | — |
 | **[RPBA-Net: An Interpretable Residual Pyramid Bilateral Affine Network for RAW-Domain ISP Enhancement](https://arxiv.org/abs/2605.03626)**<br><sub>RPBA-Net：用于 RAW 域 ISP 增强的可解释残差金字塔双边仿射网络</sub><br><sub>针对 RAW 增强中模块割裂、映射难解释和部署开销的问题，预测恒等映射引导的残差仿射校正与金字塔双边网格，通过引导驱动的自适应切片和跨尺度融合，联合恢复颜色、全局色调与局部纹理。</sub> | arXiv 2026 | — |
 | **[Freeze the Structure, Free the Color: Fourier-Domain Training for Unpaired Smartphone ISP](https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/html/Kim_Freeze_the_Structure_Free_the_Color_Fourier-Domain_Training_for_Unpaired_CVPRW_2026_paper.html)**<br><sub>固定结构、释放色彩：面向非配对手机 ISP 的傅里叶域训练</sub><br><sub>针对非配对颜色学习破坏几何结构的问题，先稳定并冻结 FourierISP 的结构分支，再结合处理模糊图像的 ViT 判别器、逆向循环一致性及 VGG 感知损失，通过分阶段训练学习颜色。</sub> | CVPRW (NTIRE) 2026 | — |
 | **[Visual Autoregressive Priors for RAW-to-sRGB Image Signal Processing](https://arxiv.org/abs/2609.18302)**<br><sub>用于 RAW 到 sRGB 图像信号处理的视觉自回归先验</sub><br><sub>针对配准不准与元数据缺失的 RAW-to-sRGB 重建，将冻结的视觉自回归模型适配为 RAW 条件的逐尺度预测器，并以小波分解的颜色损失分别约束低频色调和色度边缘，用少量可训练参数利用生成先验。</sub> | ECCVW (LoViF) 2026 | — |
@@ -306,6 +310,7 @@ flowchart LR
 | **[Efficient Deep Demosaicing with Spatially Downsampled Isotropic Networks](https://arxiv.org/abs/2601.00703)**<br><sub>利用空间下采样各向同性网络实现高效深度去马赛克</sub><br><sub>针对去马赛克计算成本，先进行空间降采样，再用数学架构设计的各向同性全卷积网络处理，评估降采样对去马赛克和联合去噪效率及质量的影响。</sub> | WACVW 2026 | [代码](https://github.com/cory-fan/jd3net)<br><sub>PyTorch</sub> |
 | **[PyNET-QxQ: An Efficient PyNET Variant for QxQ Bayer Pattern Demosaicing in CMOS Image Sensors](https://arxiv.org/abs/2203.04314)**<br><sub>PyNET-QxQ：用于 CMOS 图像传感器 QxQ Bayer 图案去马赛克的高效 PyNET 变体</sub><br><sub>针对 QxQ Bayer 非标准 CFA 的去马赛克与移动端算力限制，裁剪 PyNET 金字塔网络并采用渐进知识蒸馏，以不足原模型 2.5% 的参数保留边缘和纹理恢复能力。 <i>备注：README 要求放置 best_acc_model.pth，但未提供下载链接。</i></sub> | IEEE Access 2023 | [代码](https://github.com/Minhyeok01/PyNET-QxQ) |
 | **[SAGAN: Adversarial Spatial-asymmetric Attention for Noisy Nona-Bayer Reconstruction](https://arxiv.org/abs/2110.08619)**<br><sub>SAGAN：用于带噪 Nona-Bayer 重建的对抗空间非对称注意力</sub><br><sub>针对 Nona-Bayer 重建伪影，利用空间非对称注意力学习双向变换和大核全局上下文，并结合对抗学习联合去噪与全彩重建。</sub> | BMVC 2021 | [代码](https://github.com/sharif-apu/SAGAN_BMVC21)<br><sub>PyTorch</sub> |
+| **[Joint Demosaicing and Denoising with Self Guidance](https://openaccess.thecvf.com/content_CVPR_2020/html/Liu_Joint_Demosaicing_and_Denoising_With_Self_Guidance_CVPR_2020_paper.html)**<br><sub>利用自引导进行联合去马赛克与去噪</sub><br><sub>针对 Bayer 绿色采样更密的结构，先恢复绿色再引导其他缺失颜色，并以密度图引导适应不同空间频率，扩展到联合去噪去马赛克及超分辨率。 <i>备注：模型及训练、测试脚本已公开；DF2K 训练模型和部分损失仍列为待办，未找到预训练检查点链接。</i></sub> | CVPR 2020 | [代码](https://github.com/laulampaul/sgnet)<br><sub>PyTorch</sub> |
 | **[Deep Joint Demosaicking and Denoising](https://groups.csail.mit.edu/graphics/demosaicnet/)**<br><sub>深度联合去马赛克与去噪</sub><br><sub>针对联合去噪去马赛克的困难纹理与噪声，通过大规模难例挖掘训练卷积重建模型，直接处理含噪马赛克，并支持 Bayer 和 X-Trans 图案。 <i>备注：PyTorch 版本未实现噪声感知模型；请参考较早的 Caffe 仓库 mgharbi/demosaicnet_caffe。</i></sub> | SIGGRAPH Asia (TOG) 2016 | [代码](https://github.com/mgharbi/demosaicnet)<br><sub>PyTorch</sub> |
 | **[SegDem: Segmentation helps Demosaicing](https://arxiv.org/abs/2608.07916)**<br><sub>SegDem：让分割帮助去马赛克</sub><br><sub>针对去马赛克缺少显式场景结构信息的问题，以实例分割预训练区域和边界表征，再将解码器迁移至 RAW 重建，在 CNN、Transformer 和状态空间主干及多种 CFA 上验证。</sub> | arXiv 2026 | — |
 | **[Structural Guidance for Unified Joint Demosaicing and Denoising](https://arxiv.org/abs/2608.09995)**<br><sub>结构引导的统一联合去马赛克与去噪</sub><br><sub>针对稀疏含噪 CFA 缺少结构监督的问题，将马赛克、CFA 掩码和噪声水平统一输入，经可训练适配器对齐预训练结构编码器的域，再残差融合结构与复原特征。</sub> | arXiv 2026 | — |
@@ -321,7 +326,6 @@ flowchart LR
 | **[Deep Joint Demosaicing and High Dynamic Range Imaging within a Single Shot](https://arxiv.org/abs/2111.07281)**<br><sub>单次拍摄中的深度联合去马赛克与高动态范围成像</sub><br><sub>针对空间变化曝光中颜色稀疏及像素过欠曝的问题，以空间变化卷积处理 Bayer 结构，通过曝光引导抑制无效观测，联合优化单次拍摄 HDR 与去马赛克。</sub> | arXiv 2021 | — |
 | **[Learning to Jointly Deblur, Demosaick and Denoise Raw Images](https://arxiv.org/abs/2104.06459)**<br><sub>学习联合去除 RAW 图像模糊、马赛克与噪声</sub><br><sub>针对已知模糊下分步处理产生伪影的问题，设计可解释的联合去马赛克去模糊模块，以真实逆 ISP 生成 RAW 训练，并校正实拍相机颜色相关点扩散模糊。</sub> | arXiv 2021 | — |
 | **[Joint Demosaicking and Denoising in the Wild: The Case of Training Under Ground Truth Uncertainty](https://arxiv.org/abs/2101.04442)**<br><sub>真实环境中的联合去马赛克与去噪：在真值不确定时训练</sub><br><sub>针对干净真值本身有误差的问题，以两阶段概率退化和共轭先验描述不确定性，通过 ELBO 训练联合复原网络，并以弱先验微调适配分布外输入。</sub> | AAAI 2021 | — |
-| **[Joint Demosaicing and Denoising with Self Guidance](https://openaccess.thecvf.com/content_CVPR_2020/html/Liu_Joint_Demosaicing_and_Denoising_With_Self_Guidance_CVPR_2020_paper.html)**<br><sub>利用自引导进行联合去马赛克与去噪</sub><br><sub>针对 Bayer 绿色采样更密的结构，先恢复绿色再引导其他缺失颜色，并以密度图引导适应不同空间频率，扩展到联合去噪去马赛克及超分辨率。 <i>备注：仓库 README 仅有待办事项，代码尚未发布。</i></sub> | CVPR 2020 | [代码仓库（待发布）](https://github.com/laulampaul/sgnet) |
 | **[A Review of an Old Dilemma: Demosaicking First, or Denoising First?](https://openaccess.thecvf.com/content_CVPRW_2020/html/w31/Jin_A_Review_of_an_Old_Dilemma_Demosaicking_First_or_Denoising_CVPRW_2020_paper.html)**<br><sub>重访一个老难题：先去马赛克还是先去噪？</sub><br><sub>针对去马赛克与去噪顺序争议，系统回顾并评测含噪马赛克管线，分析插值后噪声，说明先去马赛克时传统去噪器需要的统计适配。</sub> | CVPRW (NTIRE) 2020 | — |
 | **[Joint Demosaicking and Denoising by Fine-Tuning of Bursts of Raw Images](https://arxiv.org/abs/1905.05092)**<br><sub>通过微调 RAW 连拍图像联合去马赛克与去噪</sub><br><sub>针对合成训练与真实传感器噪声的差距，直接从马赛克连拍学习联合去噪去马赛克，无需 RGB 真值，并通过连拍专属自监督微调适配当前拍摄。</sub> | ICCV 2019 | — |
 | **[Deep Demosaicing for Edge Implementation](https://arxiv.org/abs/1904.00775)**<br><sub>面向边缘部署的深度去马赛克</sub><br><sub>针对边缘设备去马赛克开销与拉链、伪色问题，设计紧凑深度重建模型并分析伪影形成，评估重建精度和计算需求的权衡。</sub> | ICIAR 2019 | — |
@@ -391,10 +395,12 @@ flowchart LR
 
 涵盖静态多帧融合复原、超分与 HDR，以及传感器域单次曝光 HDR 重建。弱光多帧融合归入此类，生成连续时序输出的方法归入视频。
 
-**提供预训练权重（13）**
+**提供预训练权重（15）**
 
 | 论文 | 发表信息 | 代码 | 权重 |
 |:--|:--|:--|:--|
+| **[RAWPrism: A Three-Task Dataset and a Unified Model for RAW-Domain Image Fusion](https://arxiv.org/abs/2611.34359)**<br><sub>RAWPrism：三任务 RAW 域图像融合数据集与统一模型</sub><br><sub>针对曝光、焦点及红外–可见光融合通常局限于 RGB 域的问题，以 CFA 感知表示、任务条件化源门控和共享骨干统一 RAW 融合；提供实拍多曝光、多焦点配对数据及重建可见光 RAW 的红外配对数据，并定义分任务评测协议。 <i>备注：需用所附脚本合并 v10_best.pt 与 ivif_branch_delta.pt，得到最终检查点；IVIF 参考渲染差异可能影响复现分数。</i></sub> | arXiv 2026 | [代码](https://github.com/TianYi-Hu-AIer/rawprism-code)<br><sub>PyTorch</sub> | [最终检查点组件（GitHub Release）](https://github.com/TianYi-Hu-AIer/rawprism-code/releases/tag/v1.0-weights) |
+| **[Bricker to BRACE: A Bracket Exposure RAW Dataset and Restoration Model for Flicker-Banding](https://arxiv.org/abs/2606.29845)**<br><sub>从 Bricker 到 BRACE：针对闪烁条纹的包围曝光 RAW 数据集与复原模型</sub><br><sub>针对随曝光变化的闪烁条纹，以频率感知先验和多尺度空间交叉注意力融合包围曝光 RAW，并建立合成/真实 Bricker 数据与条纹频率一致性指标。 <i>备注：代码、模型检查点和 Bricker 数据均已发布；公开数据与论文版本有差异，复现分数可能变化。</i></sub> | NeurIPS 2026 | [代码](https://github.com/ZZH-qwq/BRACE)<br><sub>PyTorch</sub> | [Bricker-Syn / Bricker-Real 模型（Hugging Face）](https://huggingface.co/ZZH-qwq/BRACE/tree/main) |
 | **[Dynamic Exposure Burst Image Restoration](https://arxiv.org/abs/2603.21784)**<br><sub>动态曝光连拍图像复原</sub><br><sub>针对固定连拍曝光难适应运动和光照，BAENet 根据预览、运动与增益预测逐帧曝光，通过可微连拍模拟器和分阶段训练联合优化采集与复原。</sub> | CVPR 2026 | [代码](https://github.com/woo525/DEBIR)<br><sub>PyTorch</sub> | [官方权重（Google Drive）](https://drive.google.com/drive/folders/13MfH52gQVCwDvasXscaVnv6zUwokCBJe) |
 | **[BurstM: Deep Burst Multi-scale SR using Fourier Space with Optical Flow](https://arxiv.org/abs/2409.15384)**<br><sub>BurstM：结合光流与傅里叶空间的深度连拍多尺度超分辨率</sub><br><sub>针对连拍超分辨率的倍率灵活性，以光流对齐帧并预测连续傅里叶系数表示高频纹理，使同一模型支持多个输出倍率。</sub> | ECCV 2024 | [代码](https://github.com/Egkang-Luis/BurstM)<br><sub>PyTorch</sub> | [SyntheticBurst 模型（Google Drive）](https://drive.google.com/file/d/1XzBOV_F2un0nBWBdCCQCmDzvXlmee-cO/view?usp=sharing)<br>[BurstSR 模型（Google Drive）](https://drive.google.com/file/d/1id83q_IOF7qawO5_4WJ4ZGOFvxkcwbFw/view?usp=sharing) |
 | **[Burstormer: Burst Image Restoration and Enhancement Transformer](https://arxiv.org/abs/2304.01194)**<br><sub>Burstormer：用于连拍图像复原与增强的 Transformer</sub><br><sub>针对复杂连拍运动与帧间通信，采用 Transformer 结合可变形配准、参考特征增强和循环连拍采样，逐步融合局部及非局部信息后上采样。 <i>备注：其他任务的权重列在相应子目录的 README 中。</i></sub> | CVPR 2023 | [代码](https://github.com/akshaydudhane16/Burstormer)<br><sub>PyTorch</sub> | [合成连拍超分辨率检查点（OneDrive）](https://mbzuaiac-my.sharepoint.com/:u:/g/personal/akshay_dudhane_mbzuai_ac_ae/ER8mPnjoSIZAnaKA8YyCeE8BA_uQr_73b5qRZx9sh9Rzvw?e=Sc4HFJ) |
@@ -409,7 +415,7 @@ flowchart LR
 | **[Deep Reparametrization of Multi-Frame Super-Resolution and Denoising](https://arxiv.org/abs/2108.08286)**<br><sub>多帧超分辨率与去噪的深度重参数化</sub><br><sub>针对物理多帧融合与学习先验结合，以学习误差度量和潜图像特征重新参数化 MAP 目标，将成像模型移入潜空间，统一用于连拍去噪和超分辨率。</sub> | ICCV 2021 | [代码](https://github.com/goutamgmb/deep-rep)<br><sub>PyTorch</sub> | [模型库（由安装脚本自动下载）](https://github.com/goutamgmb/deep-rep#model-zoo) |
 | **[Deep Burst Super-Resolution](https://openaccess.thecvf.com/content/CVPR2021/html/Bhat_Deep_Burst_Super-Resolution_CVPR_2021_paper.html)**<br><sub>深度连拍超分辨率</sub><br><sub>针对多帧 RAW 数字变焦，以光流配准噪声帧、注意力融合后生成去噪放大 RGB，并提供手机连拍与单反高分辨率参考配对的 BurstSR 数据。 <i>备注：挑战赛工具包：goutamgmb/NTIRE21_BURSTSR。</i></sub> | CVPR 2021 | [代码](https://github.com/goutamgmb/deep-burst-sr)<br><sub>PyTorch</sub> | [模型库（由安装脚本自动下载）](https://github.com/goutamgmb/deep-burst-sr#model-zoo) |
 
-**仅有代码或尚未公开（29）**
+**仅有代码或尚未公开（28）**
 
 | 论文 | 发表信息 | 代码 |
 |:--|:--|:--|
@@ -421,7 +427,6 @@ flowchart LR
 | **[GenMFSR: Generative Multi-Frame Image Restoration and Super-Resolution](https://arxiv.org/abs/2603.19187)**<br><sub>GenMFSR：生成式多帧图像复原与超分辨率</sub><br><sub>针对多帧 RAW 重建缺少生成先验，配准连拍观测并将生成约束在 RAW 高频区域，联合去噪、去马赛克与超分辨率，同时抑制低频伪影。</sub> | arXiv 2026 | — |
 | **[LatentBurst: A Fast and Efficient Multi Frame Super-Resolution for Hexadeca-Bayer Pattern CIS images](https://arxiv.org/abs/2604.23268)**<br><sub>LatentBurst：面向十六合一 Bayer 图案 CMOS 图像传感器图像的快速高效多帧超分辨率</sub><br><sub>针对 Hexadeca-Bayer 连拍移动端重建，以潜空间金字塔配准融合和高效 U-Net 处理大运动，并用光流微调及两步蒸馏缩小合成到真实的域差距。</sub> | arXiv 2026 | — |
 | **[RawMetaDiff: Unlocking Extreme Darkness from Dual-Exposure RAW with Meta-Guided Diffusion](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_RawMetaDiff_Unlocking_Extreme_Darkness_from_Dual-Exposure_RAW_with_Meta-Guided_Diffusion_CVPR_2026_paper.html)**<br><sub>RawMetaDiff：通过元数据引导扩散挖掘双曝光 RAW 中的极暗场景信息</sub><br><sub>针对极暗双曝光错位，以 RAW 元数据引导扩散：通道颜色迁移对齐全局统计，元数据归一化交叉注意力建立空间对应并恢复暗部细节，发布约千组 DERaw 数据。</sub> | CVPR 2026 | — |
-| **[Bricker to BRACE: A Bracket Exposure RAW Dataset and Restoration Model for Flicker-Banding](https://arxiv.org/abs/2606.29845)**<br><sub>从 Bricker 到 BRACE：针对闪烁条纹的包围曝光 RAW 数据集与复原模型</sub><br><sub>针对随曝光变化的闪烁条纹，以频率感知先验和多尺度空间交叉注意力融合包围曝光 RAW，并建立合成/真实 Bricker 数据与条纹频率一致性指标。 <i>备注：README 中模型与数据下载仍列为待办事项。</i></sub> | arXiv 2026 | [代码仓库（待发布）](https://github.com/ZZH-qwq/BRACE) |
 | **[Keyframe-Centric State-Space Modeling for Burst Image Super-Resolution](https://arxiv.org/abs/2503.19634)**<br><sub>以关键帧为中心的连拍图像超分辨率状态空间建模</sub><br><sub>针对连拍超分辨率长序列开销，将主要重建计算集中在关键帧，以 Gather–Aggregate–Scatter 传递亚像素信息，用小波条件状态空间路由强调高频并保留原视角特征。</sub> | SIGGRAPH Asia 2026 | — |
 | **[Neural Block-wise Auto-exposure for Single-Shot High Dynamic Range Imaging](https://arxiv.org/abs/2610.18733)**<br><sub>用于单次拍摄高动态范围成像的神经分块自动曝光</sub><br><sub>针对单次 HDR 采集的局部亮度差异，根据预览图及其曝光时间预测每个不重叠 16×16 传感器块的曝光，并比较 RAW 与 sRGB 预览条件。 <i>备注：2026-10-09 发布，2026-10-16 修订。2026-10-28 核验时，论文与仓库检索均未发现实现代码或预训练检查点链接。</i></sub> | arXiv 2026 | — |
 | **[QMambaBSR: Burst Image Super-Resolution with Query State Space Model](https://arxiv.org/abs/2408.08665)**<br><sub>QMambaBSR：利用查询状态空间模型进行连拍图像超分辨率</sub><br><sub>针对连拍亚像素细节与随机噪声难分，以帧间查询和帧内状态空间扫描提取一致信息，再根据亚像素分布预测自适应上采样核，重建场景细节。</sub> | CVPR 2025 | — |
@@ -634,12 +639,13 @@ flowchart LR
 
 无损或有损 RAW 编码、JPEG 加学习式元数据的重建，以及渲染与压缩联合优化。以码率、存储或熵编码为核心，区别于一般逆向 ISP。
 
-**提供预训练权重（3）**
+**提供预训练权重（4）**
 
 | 论文 | 发表信息 | 代码 | 权重 |
 |:--|:--|:--|:--|
 | **[Raw-JPEG Adapter: Efficient Raw Image Compression with JPEG](https://arxiv.org/abs/2509.19624)**<br><sub>Raw-JPEG Adapter：利用 JPEG 高效压缩 RAW 图像</sub><br><sub>针对线性 RAW 难用标准 JPEG 高效存储，学习紧凑可逆的空间及可选频域变换，将参数写入 JPEG 注释字段，在兼容标准编解码器的同时支持 RAW 重建。</sub> | ECCV 2026 | [代码](https://github.com/SamsungLabs/raw-jpeg-adapter)<br><sub>PyTorch</sub> | [models/raw_jpeg_adapter_q_\*.pth（仓库内）](https://github.com/SamsungLabs/raw-jpeg-adapter/tree/main/models) |
 | **[RAWIC: Bit-Depth Adaptive Lossless Raw Image Compression](https://arxiv.org/abs/2603.28105)**<br><sub>RAWIC：位深自适应的无损 RAW 图像压缩</sub><br><sub>针对不同比特深度 RAW 的无损压缩，将 Bayer 打包为 RGGB 图块，以逐图块比特深度调制学习式熵模型，使概率估计适应局部信号范围。 <i>备注：README 还列有百度网盘镜像。</i></sub> | ICME 2026 | [代码](https://github.com/chunbaobao/RAWIC)<br><sub>PyTorch</sub> | [主模型与消融模型（北京大学网盘）](https://disk.pku.edu.cn/link/AACF89B6C4E991420B9FF93197230EA21D) |
+| **[Edge-Efficient Joint RAW Image Compression and Restoration for Smart Wearable Devices](https://arxiv.org/abs/2611.24805)**<br><sub>面向智能可穿戴设备的边缘高效 RAW 图像联合压缩与复原</sub><br><sub>针对可穿戴相机算力和传输受限、压缩噪声浪费码率的问题，联合训练轻量 RAW 编码器与更大后端解码器，协同完成压缩、去噪和去马赛克；再蒸馏更小发送端，评测复原质量、码率与设备延迟。 <i>备注：仅含推理所需 FP16 权重；每条码流必须配合对应的 Ours-S 或 Ours-M 解码器检查点。</i></sub> | arXiv 2026 | [代码](https://github.com/coolsyn2000/CRAW)<br><sub>PyTorch</sub> | [Ours-S FP16 权重（Google Drive）](https://drive.google.com/file/d/1_e8Oi28LN9lqUwekWumcBm2Enlu7yIeh/view?usp=sharing)<br>[Ours-M FP16 权重（Google Drive）](https://drive.google.com/file/d/1opwk4OF1jhN2cFblA17XmkFczdeJLh1O/view?usp=sharing) |
 | **[Raw Image Reconstruction with Learned Compact Metadata](https://openaccess.thecvf.com/content/CVPR2023/html/Wang_Raw_Image_Reconstruction_With_Learned_Compact_Metadata_CVPR_2023_paper.html)**<br><sub>利用学习型紧凑元数据重建 RAW 图像</sub><br><sub>针对保留 JPEG 时 RAW 辅助存储开销，学习紧凑潜元数据和 sRGB 引导熵上下文模型，根据区域信息量分配比特，改善单位存储的重建质量。</sub> | CVPR 2023 | [代码](https://github.com/wyf0912/R2LCM)<br><sub>PyTorch</sub> | [索尼模型（Google Drive）](https://drive.google.com/file/d/19IFLxyreqNOWA573phNyvBUBwRwmXHtt/view?usp=sharing)<br>[三星模型（Google Drive）](https://drive.google.com/file/d/1xcEAgJztsI6QWaEpjqQzrYolKvHPzwZc/view?usp=sharing) |
 
 **仅有代码或尚未公开（5）**
@@ -676,7 +682,7 @@ flowchart LR
 | **[Dirty Pixels: Towards End-to-End Image Processing and Perception](https://arxiv.org/abs/1701.06487)**<br><sub>Dirty Pixels：迈向端到端图像处理与感知</sub><br><sub>针对成像与识别分开优化，以可微架构联合训练去马赛克、去噪、去模糊、色调映射和分类，使用下游任务监督并在合成及实拍数据验证。 <i>备注：采用 MIT 许可证。</i></sub> | ACM TOG 2021 | [代码](https://github.com/princeton-computational-imaging/DirtyPixels)<br><sub>TensorFlow</sub> | [README：代码、数据与训练完成的模型](https://github.com/princeton-computational-imaging/DirtyPixels) |
 | **[Multitask AET with Orthogonal Tangent Regularity for Dark Object Detection](https://arxiv.org/abs/2205.03346)**<br><sub>结合正交切线正则性的多任务自编码变换，用于暗光目标检测</sub><br><sub>针对暗场景目标与光照退化表征纠缠，联合检测和自编码变换并施加正交切空间正则，借助合成低光从普通标注检测集训练。 <i>备注：百度网盘镜像提取码为 1234。</i></sub> | ICCV 2021 | [代码](https://github.com/cuiziteng/ICCV_MAET)<br><sub>PyTorch (mmdet)</sub> | [MAET-COCO（Google Drive）](https://drive.google.com/file/d/1C7qntr0bW7piaNZPqPzpNZ0fIs8th-Qh/view?usp=sharing)<br>[MAET-EXDark（Google Drive）](https://drive.google.com/file/d/1XCP4IgW579WlGljegDCjYpQA0V3vq7-E/view?usp=sharing) |
 
-**仅有代码或尚未公开（32）**
+**仅有代码或尚未公开（34）**
 
 | 论文 | 发表信息 | 代码 |
 |:--|:--|:--|
@@ -689,7 +695,9 @@ flowchart LR
 | **[GenISP: Neural ISP for Low-Light Machine Cognition](https://arxiv.org/abs/2205.03688)**<br><sub>GenISP：用于低光机器认知的神经 ISP</sub><br><sub>针对跨传感器低光检测，先转到设备无关颜色空间，再分两级预测全局颜色参数，以预训练检测器指导训练，并提供带标注 RAW-NOD 数据。 <i>备注：第三方复现；数据集位于 igor-morawski/RAW-NOD。</i></sub> | CVPRW (NTIRE) 2022 | [非官方代码](https://github.com/Capsar/DL-GenISP) |
 | **[Matching in the Dark: A Dataset for Matching Image Pairs of Low-light Scenes](https://arxiv.org/abs/2109.03585)**<br><sub>暗光中的匹配：用于低光场景图像对匹配的数据集</sub><br><sub>针对极暗场景局部匹配，建立 MID RAW 图像对数据，对比八种增强与十一种匹配流程，研究保留的传感器精度能否改善特征对应。 <i>备注：仓库仅提供 MID 数据集（Google Drive，约 460 GB），无模型。</i></sub> | ICCV 2021 | [代码](https://github.com/Wenzhengchina/Matching-in-the-Dark) |
 | **[Crafting Object Detection in Very Low Light](https://github.com/ying-fu/LODDataset)**<br><sub>构建极低光环境下的目标检测</sub><br><sub>针对极低光检测缺少基准，采集低光/正常光 RAW 配对及目标标注，评测传感器域处理，分析增强选择与检测性能的关系。 <i>备注：数据集仓库提供百度网盘下载，提取码 2021；AdaptiveISP 等项目提供整理版本。</i></sub> | BMVC 2021 | [代码](https://github.com/ying-fu/LODDataset) |
+| **[Dem2TA: Beyond Pixels, Towards Perception](https://arxiv.org/abs/2611.27209)**<br><sub>Dem2TA：超越像素，面向感知</sub><br><sub>针对去马赛克未充分参与下游感知适配的问题，以重建监督及语义、任务表征对齐联合适配预训练重建前端与任务网络；再冻结重建部分，学习局部 ISP 渲染，用于 RAW 检测和框提示分割。 <i>备注：论文链接的 cipi666/Dem2TA 在 2026-11-26 检查时返回 404，尚未核实到公开实现。</i></sub> | arXiv 2026 | — |
 | **[FreqAdapt: Frequency-Adaptive Processing for RAW Object Detection](https://arxiv.org/abs/2608.03385)**<br><sub>FreqAdapt：用于 RAW 目标检测的频率自适应处理</sub><br><sub>针对 RAW 检测的轻量适配，联合编码傅里叶幅度、相位和空间特征预测 ISP 参数，再以可学习频率感知融合增强检测相关细节。</sub> | arXiv 2026 | — |
+| **[ILLRAW: Illumination-Aware RAW Object Detection](https://arxiv.org/abs/2611.02995)**<br><sub>ILLRAW：光照感知 RAW 目标检测</sub><br><sub>针对 RAW 到 sRGB 转换可能丢失检测所需线性传感器信息的问题，以轻量输入适配器直接学习 RAW 特征；通过光照注意力融合光照掩码与 Bayer 通道敏感嵌入，并在 AODRaw、LOD 和 PascalRAW 上评测不同曝光条件。</sub> | ACCV 2026 | — |
 | **[RawVLA: Embodied Neural Image Signal Processor For Robotic Manipulation](https://arxiv.org/abs/2609.37530)**<br><sub>RawVLA：面向机器人操作的具身神经图像信号处理器</sub><br><sub>针对成像对机器人动作的影响，分析增益、噪声、颜色、色调和位深后，为冻结视觉语言动作策略训练流式神经 ISP，并建立正常与恶劣采集条件下的 RawVLA-Bench。</sub> | arXiv 2026 | — |
 | **[UniISP: A Unified ISP Framework for Both Human and Machine Vision](https://arxiv.org/abs/2605.07359)**<br><sub>UniISP：兼顾人类与机器视觉的统一 ISP 框架</sub><br><sub>针对观看与机器感知目标不同，以混合注意力完成视觉监督渲染，再通过特征适配器把 ISP 中间信息传给下游网络，在共享处理中保留任务线索。</sub> | arXiv 2026 | — |
 | **[Making the Discrete Continuous: Synthetic RAW Augmentations for Fine-Grained Evaluation of Person Detection Performance in Low Light](https://arxiv.org/abs/2605.22455)**<br><sub>让离散变连续：利用合成 RAW 增强精细评估低光下的行人检测性能</sub><br><sub>针对行人检测测试光照分布稀疏，以匹配相机噪声模型的 RAW 低光增强连续生成不同照度样本，并对比真实与合成数据的性能变化趋势。</sub> | CVPRW 2026 | — |
@@ -759,7 +767,7 @@ flowchart LR
 | **[AIM 2020 Challenge on Learned Image Signal Processing Pipeline](https://arxiv.org/abs/2011.04994)**<br><sub>AIM 2020 学习型图像信号处理管线挑战赛</sub><br><sub>针对手机到单反神经渲染，以 Huawei P20 RAW 对应 Canon 参考，结合保真度和用户感知评测，汇总去马赛克、复原及颜色映射管线。<br><b>实现资源：MW-ISPNet。</b>针对 AIM 2020 手机 RAW 到单反 RGB 的重建任务，MW-ISPNet 结合 U-Net、多级小波和残差通道注意力进行复原与颜色渲染；所链接文献为记载该方案的挑战报告。</sub> | ECCVW 2020 | MW-ISPNet：[代码](https://github.com/cszhilu1998/MW-ISPNet)<br><sub>PyTorch</sub> | [MW-ISPNet · 赛道 1 模型（Google Drive）](https://drive.google.com/drive/folders/1lt5eXn49LgLzdj3z7k7lPK0B7obiLIHd?usp=sharing)<br>[MW-ISPNet · 赛道 2 模型（Google Drive）](https://drive.google.com/drive/folders/1uyU1huZnh8Wf7BYFkXVfrTl64EuFNcO7?usp=sharing) |
 | **[NTIRE 2020 Challenge on Real Image Denoising: Dataset, Methods and Results](https://arxiv.org/abs/2005.04117)**<br><sub>NTIRE 2020 真实图像去噪挑战赛：数据集、方法与结果</sub><br><sub>针对传感器与显示域真实噪声去除，提供 SIDD+ 评测数据并设置 Bayer/sRGB 赛道，按共同去噪协议比较参赛模型。<br><b>实现资源：MWRCANet。</b>针对真实 Bayer 噪声，结合多级小波分解与残差通道注意力聚合复原特征；所链接 NTIRE 2020 报告记载该 RAW 赛道方案及 SIDD+ 评测协议。</sub> | CVPRW 2020 | MWRCANet：[代码](https://github.com/happycaoyue/NTIRE20_raw_image_denoising_winner_MWRCANet)<br><sub>PyTorch</sub> | [MWRCANet · RAW 模型 dn_mwrcanet_raw_c1.pth（Google Drive）](https://drive.google.com/drive/folders/1T23SqUEE1_oGGBK-gaRJ3L1jfVctRQtX?usp=sharing)<br>[MWRCANet · 镜像（百度网盘，提取码 0odp）](https://pan.baidu.com/s/1Hbo86y3NYYf-WtLONRH3Sg) |
 
-**仅有代码或尚未公开（27）**
+**仅有代码或尚未公开（29）**
 
 | 论文 | 发表信息 | 代码 |
 |:--|:--|:--|
@@ -769,8 +777,10 @@ flowchart LR
 | **[Reversed Image Signal Processing and RAW Reconstruction. AIM 2022 Challenge Report](https://arxiv.org/abs/2210.11153)**<br><sub>逆向图像信号处理与 RAW 重建：AIM 2022 挑战赛报告</sub><br><sub>针对无元数据 RGB 到传感器图像恢复，设置两个手机逆 ISP 赛道，汇总基线与 RAW 重建方法，支持下游复原训练数据生成。</sub> | ECCVW 2022 | [代码](https://github.com/mv-lab/AISP/tree/main/aim22-reverseisp) |
 | **[NTIRE 2021 Challenge on Burst Super-Resolution: Methods and Results](https://openaccess.thecvf.com/content/CVPR2021W/NTIRE/html/Bhat_NTIRE_2021_Challenge_on_Burst_Super-Resolution_Methods_and_Results_CVPRW_2021_paper.html)**<br><sub>NTIRE 2021 连拍超分辨率挑战赛：方法与结果</sub><br><sub>针对含噪 RAW 连拍四倍重建，分设合成与真实手持赛道，比较配准、融合及重建设计，联合评测去噪、去马赛克与超分。 <i>备注：提供官方工具包与测试集。</i></sub> | CVPRW 2021 | [代码](https://github.com/goutamgmb/NTIRE21_BURSTSR) |
 | **[NTIRE 2026 Challenge on Learned Smartphone ISP with Unpaired Data: Methods and Results](https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/html/Perevozchikov_NTIRE_2026_Challenge_on_Learned_Smartphone_ISP_with_Unpaired_Data_CVPRW_2026_paper.html)**<br><sub>NTIRE 2026 非配对数据学习型智能手机 ISP 挑战赛：方法与结果</sub><br><sub>针对无配对 ISP 学习缺少基准，建立覆盖九百余个 Pixel 6 场景的 UP-ISP 与统一 RAW-to-sRGB 协议，报告官方基线及各队非配对训练方案。</sub> | CVPRW 2026 | — |
+| **[When Is the Expensive Method Worth It? A Content-Driven Analysis of Classical Bayer Demosaicing](https://arxiv.org/abs/2611.20854)**<br><sub>何时值得采用高开销方法？经典 Bayer 去马赛克的图像内容分析</sub><br><sub>针对高开销方向性去马赛克是否值得采用的问题，在受控马赛克生成流程下比较四个数据集共 80 张图像上的六种经典方法；分析质量收益与图像描述子的关系，并以留一图像验证评估可解释的二层方法选择树。</sub> | arXiv 2026 | — |
 | **[The Need for Neural ISP in the Small-Pixel Era: How Shrinking Pixels Push Optics to the Limit and Neural Restoration Pushes Back](https://arxiv.org/abs/2606.07675)**<br><sub>小像素时代对神经 ISP 的需求：像素缩小如何将光学性能推向极限，以及神经复原如何弥补</sub><br><sub>针对缩小像素后的成像极限，在五种像素间距下模拟长焦模组并比较分阶段和神经 ISP，分析残余光学像差及低信噪比多帧恢复。</sub> | arXiv 2026 | — |
 | **[A Reference-Free Framework for Evaluating Single-Frame ISP Pipelines](https://arxiv.org/abs/2607.23321)**<br><sub>用于评估单帧 ISP 管线的无参考框架</sub><br><sub>针对无干净参考的管线评估，根据输出和 ISO 预测代理 sRGB 参考，再计算标准全参考指标；ISP 组件变化时以轻量 LoRA 适配评估器。</sub> | arXiv 2026 | — |
+| **[Learned Smartphone ISP on Mobile GPUs: Mobile AI 2026 Challenge Report](https://arxiv.org/abs/2611.05008)**<br><sub>移动 GPU 上的学习式手机 ISP：Mobile AI 2026 挑战赛报告</sub><br><sub>针对学习式 RAW 到 RGB 模型的手机部署评测，比较基于 Fujifilm UltraISP 训练的参赛方案，并在骁龙 8 Elite Gen 5 与天玑 9500 GPU 上测量运行时间；记录模型设计及赛题特定的画质、延迟评测协议。 <i>备注：论文链接的 MAI 格式转换研讨会仓库属于工具资料，不能据此认定报告中的 ISP 模型已发布。</i></sub> | arXiv 2026 | — |
 | **[AIM 2025 Low-light RAW Video Denoising Challenge: Dataset, Methods and Results](https://arxiv.org/abs/2508.16830)**<br><sub>AIM 2025 低光 RAW 视频去噪挑战赛：数据集、方法与结果</sub><br><sub>针对跨传感器时序去噪，提供十四种手机传感器的 756 组十帧序列及平均参考，在多光照曝光下以 PSNR/SSIM 评测保留 Bayer 的末帧输出。</sub> | ICCVW 2025 | — |
 | **[AIM 2025 Challenge on Real-World RAW Image Denoising](https://arxiv.org/abs/2510.06601)**<br><sub>AIM 2025 真实世界 RAW 图像去噪挑战赛</sub><br><sub>针对合成训练的跨相机去噪，以五款单反真实低光 RAW 评测噪声合成、网络和训练方案，同时考虑全参考保真度与无参考质量指标。</sub> | ICCVW 2025 | — |
 | **[NTIRE 2025 Challenge on RAW Image Restoration and Super-Resolution](https://arxiv.org/abs/2506.02197)**<br><sub>NTIRE 2025 RAW 图像复原与超分辨率挑战赛</sub><br><sub>针对盲传感器域复原评测，设置未知退化下 RAW 去噪去模糊和二倍 Bayer 超分任务，汇总可用于相机管线的方法与结果。</sub> | CVPRW 2025 | — |
@@ -797,6 +807,7 @@ flowchart LR
 
 | 数据集 | 年份 | 采集方式 | 规模 | 用途 | 链接 |
 |:--|:--|:--|:--|:--|:--|
+| **LC-ISP**<br><sub>LC-ISP 基准</sub> | 2026 | 对齐的实时预览与拍摄数据流：RAW、ProRAW、预览及参考图像 | 48,546 训练 / 5,400 验证样本（修订后的公开划分） | RAW 到 sRGB 与中间结果监督；作者提供百度下载，提取码 j4g6 | [数据集](https://github.com/CVL-UESTC/LC-ISP#dataset) |
 | **Fujifilm UltraISP**<br><sub>MicroISP / MAI 2022</sub> | 2022 | 手机传感器 RAW 与富士 GFX100（1.02 亿像素）图像配对 | 高分辨率图像对 | 移动端 ISP 与非配对 ISP 训练 | [数据集](https://github.com/gosha20777/mai-25/releases/tag/1.0.0) |
 | **ISPW**<br><sub>将智能手机变成单反相机</sub> | 2022 | 真实场景中的手机与单反弱配对图像 | — | 弱对齐条件下的 ISP 学习；仓库 README 中的 ETH 下载链接返回 404（2026-10-11 检查） | [数据集](https://github.com/4rdhendu/TransformPhone2DSLR) |
 | **MAI21 Learned ISP**<br><sub>MAI 2021 挑战赛</sub> | 2021 | Sony IMX586 手机 RAW 与富士 GFX100 sRGB 配对 | 需要在 CodaLab 注册 | 手机 NPU 上的 ISP 训练与运行时间评测 | [数据集](https://competitions.codalab.org/competitions/28054) |
@@ -809,6 +820,8 @@ flowchart LR
 | **SID**<br><sub>Learning to See in the Dark</sub> | 2018 | Sony α7S II（Bayer）与富士 X-T2（X-Trans）的短曝光和长曝光图像 | 5,094 张短曝光 RAW 图像 | 弱光 RAW-to-sRGB；自 2025-09 起需手动下载（Sony 25 GB / Fuji 52 GB） | [数据集](https://github.com/cchen156/Learning-to-See-in-the-Dark) |
 | **PixelShift200**<br><sub>TENet</sub> | 2022 | Sony 像素位移技术的全彩采样 | 210 张 4K 图像 | 为去马赛克及联合去噪、去马赛克、超分辨率提供真实参考图像 | [数据集](http://guochengqian.github.io/project/pixelshift200) |
 | **SR-RAW**<br><sub>Zoom to Learn</sub> | 2019 | Sony FE 24-240 镜头在多个焦距下拍摄的光学变焦 RAW | 500 个序列 | RAW 超分辨率；LiteISPNet 也用其评估 RAW-to-sRGB | [数据集](https://drive.google.com/drive/folders/1FHhcrZjYvFm-zliziQIRVzYjlZUCikai?usp=sharing) |
+| **Bricker**<br><sub>Bricker to BRACE</sub> | 2026 | 五帧包围曝光 RAW 序列与真值，包含合成及真实闪烁条纹 | 合成：1,000 训练 / 100 测试；真实：250 训练 / 40 测试 | 多曝光 RAW 闪烁条纹去除；公开数据与论文版本不同 | [数据集](https://huggingface.co/datasets/ZZH-qwq/Bricker) |
+| **RAWPrism**<br><sub>RAWPrism</sub> | 2026 | 实拍多曝光与多焦点 RAW；由 FMB 衍生、以 ReRAW 重建可见光 RAW 的红外配对 | 422 个多曝光场景；150 组多焦点配对；1,500 个红外–可见光样本 | 统一 RAW 融合；作者提供百度下载，提取码 zdpb；遵循 FMB 署名及渲染协议 | [数据集](https://github.com/TianYi-Hu-AIer/rawprism-code#data) |
 | **BurstSR**<br><sub>DBSR</sub> | 2021 | 三星 Galaxy S8 连拍与佳能 5D Mark IV 图像配对 | 包含真实与合成赛道 | 连拍超分辨率 | [数据集](https://github.com/goutamgmb/NTIRE21_BURSTSR) |
 | **HDR+ Burst**<br><sub>Hasinoff 等</sub> | 2016 | Google 手机 RAW 连拍及 HDR+ 输出 | 3,640 组连拍 | 连拍融合与 ISP 训练（CameraNet 等） | [数据集](https://hdrplusdata.org/) |
 | **Camera-Native VR180**<br><sub>Lu 2026</sub> | 2026 | 两台 Blackmagic URSA Cine Immersive 立体鱼眼相机；每个样本同时提供 Blackmagic RAW、鱼眼及半等距柱状投影 HEVC，并附出厂镜头标定 | 1,211 个样本（636 段立体视频，多数为 90 fps；575 组立体静态图像） | 用于立体 / 沉浸式视频处理与编码的相机原生 RAW 数据（CC BY-NC 4.0） | [数据集](https://huggingface.co/datasets/lulinxuan/VR180) |
@@ -909,7 +922,7 @@ flowchart LR
 
 ## 关于本目录
 
-**收集方式。** 初始目录筛选了 CVF Open Access 的 CVPR、ICCV、WACV 及 NTIRE、Mobile AI、MIPI、AIM 等工作坊，并参考 ECVA、NeurIPS、arXiv 关键词搜索与相关论文目录。此次更新复查近期 RAW/ISP 论文及官方代码仓库，具体来源和变更见[更新记录](guide/literature-update-2026-10-28.md)。
+**收集方式。** 初始目录筛选了 CVF Open Access 的 CVPR、ICCV、WACV 及 NTIRE、Mobile AI、MIPI、AIM 等工作坊，并参考 ECVA、NeurIPS、arXiv 关键词搜索与相关论文目录。此次更新复查近期 RAW/ISP 论文及官方代码仓库，具体来源和变更见[更新记录](guide/literature-update-2026-11-26.md)。
 
 **代码与权重。** 全面仓库核验日期为 2026-10-11，新增或修订条目的核验日期在备注或更新记录中注明。权重链接及网盘提取码来自官方说明；未下载或运行检查点。托管文件可能变化，权重仍受各作者许可约束。
 

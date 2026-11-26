@@ -1,8 +1,10 @@
 # Chinese translations keyed by the exact canonical paper name.
 BRACE:
   title: 从 Bricker 到 BRACE：针对闪烁条纹的包围曝光 RAW 数据集与复原模型
-  tldr: "针对随曝光变化的闪烁条纹，以频率感知先验和多尺度空间交叉注意力融合包围曝光 RAW，并建立合成/真实 Bricker 数据与条纹频率一致性指标。"
-  note: README 中模型与数据下载仍列为待办事项。
+  tldr: 针对随曝光变化的闪烁条纹，以频率感知先验和多尺度空间交叉注意力融合包围曝光 RAW，并建立合成/真实 Bricker 数据与条纹频率一致性指标。
+  note: 代码、模型检查点和 Bricker 数据均已发布；公开数据与论文版本有差异，复现分数可能变化。
+  weight_labels:
+  - Bricker-Syn / Bricker-Real 模型（Hugging Face）
 BurstGP:
   title: BurstGP：利用生成先验增强 RAW 连拍图像超分辨率
   tldr: "针对连拍超分纹理不足，以多帧扩散先验增强传统重建器，结合退化感知条件和 sRGB 到线性域逆变换，在保留线性域保真度的同时控制生成细节。"
@@ -639,8 +641,8 @@ Raw Image Deblurring:
   tldr: "针对非线性渲染前去模糊的研究缺口，建立 RAW/已处理图像配对的 Deblur-RAW 数据及 RAW 复原网络，并检验跨传感器迁移和现有模型使用 RAW 训练的收益。"
 SGNet (JDD):
   title: 利用自引导进行联合去马赛克与去噪
-  tldr: "针对 Bayer 绿色采样更密的结构，先恢复绿色再引导其他缺失颜色，并以密度图引导适应不同空间频率，扩展到联合去噪去马赛克及超分辨率。"
-  note: 仓库 README 仅有待办事项，代码尚未发布。
+  tldr: 针对 Bayer 绿色采样更密的结构，先恢复绿色再引导其他缺失颜色，并以密度图引导适应不同空间频率，扩展到联合去噪去马赛克及超分辨率。
+  note: 模型及训练、测试脚本已公开；DF2K 训练模型和部分损失仍列为待办，未找到预训练检查点链接。
 Deep Demosaicing for Edge:
   title: 面向边缘部署的深度去马赛克
   tldr: "针对边缘设备去马赛克开销与拉链、伪色问题，设计紧凑深度重建模型并分析伪影形成，评估重建精度和计算需求的权衡。"
@@ -1688,3 +1690,39 @@ RViDeNet:
 High-Sensitivity Noise Video:
   title: 通过探索高感光度相机噪声增强低光视频
   tldr: "针对高增益下简单噪声假设失效的问题，从物理来源建立高感光噪声模型并合成亮暗视频，用基于 LSTM 的网络联合学习时序去噪与亮度恢复。"
+RAWPrism:
+  title: RAWPrism：三任务 RAW 域图像融合数据集与统一模型
+  tldr: 针对曝光、焦点及红外–可见光融合通常局限于 RGB 域的问题，以 CFA 感知表示、任务条件化源门控和共享骨干统一 RAW 融合；提供实拍多曝光、多焦点配对数据及重建可见光 RAW 的红外配对数据，并定义分任务评测协议。
+  weight_labels:
+  - 最终检查点组件（GitHub Release）
+  note: 需用所附脚本合并 v10_best.pt 与 ivif_branch_delta.pt，得到最终检查点；IVIF 参考渲染差异可能影响复现分数。
+Dem2TA:
+  title: Dem2TA：超越像素，面向感知
+  tldr: 针对去马赛克未充分参与下游感知适配的问题，以重建监督及语义、任务表征对齐联合适配预训练重建前端与任务网络；再冻结重建部分，学习局部 ISP 渲染，用于 RAW 检测和框提示分割。
+  note: 论文链接的 cipi666/Dem2TA 在 2026-11-26 检查时返回 404，尚未核实到公开实现。
+LG-FiLM:
+  title: LG-FiLM：用于 RAW 到 RGB 重建的局部–全局混合专家调制
+  tldr: 针对 RAW 渲染随场景变化的去噪、颜色和色调需求，在共享编码器–解码器瓶颈插入轻量仿射混合专家；由局部邻域及全局场景描述预测专家缩放、偏移和混合权重，在同一重建路径中调整处理方式。
+CRAW:
+  title: 面向智能可穿戴设备的边缘高效 RAW 图像联合压缩与复原
+  tldr: 针对可穿戴相机算力和传输受限、压缩噪声浪费码率的问题，联合训练轻量 RAW 编码器与更大后端解码器，协同完成压缩、去噪和去马赛克；再蒸馏更小发送端，评测复原质量、码率与设备延迟。
+  weight_labels:
+  - Ours-S FP16 权重（Google Drive）
+  - Ours-M FP16 权重（Google Drive）
+  note: 仅含推理所需 FP16 权重；每条码流必须配合对应的 Ours-S 或 Ours-M 解码器检查点。
+Classical Bayer Demosaicing Analysis:
+  title: 何时值得采用高开销方法？经典 Bayer 去马赛克的图像内容分析
+  tldr: 针对高开销方向性去马赛克是否值得采用的问题，在受控马赛克生成流程下比较四个数据集共 80 张图像上的六种经典方法；分析质量收益与图像描述子的关系，并以留一图像验证评估可解释的二层方法选择树。
+LC-ISP:
+  title: LC-ISP 基准：利用实时预览与拍摄数据流学习高级 ISP
+  tldr: 针对跨相机采集导致 ISP 配对数据错位的问题，利用实时预览与拍摄数据流建立约 5.39 万组对齐数据，并提供中间结果用于模块监督；以两阶段复原与增强基线评测这些监督目标如何支持多场景轻量 RAW 到 sRGB
+    重建。
+  note: 已发布训练与评测代码，未找到基线检查点；公开数据已重新划分，应使用发布的划分文件。
+MAI 2026 Mobile GPU ISP:
+  title: 移动 GPU 上的学习式手机 ISP：Mobile AI 2026 挑战赛报告
+  tldr: 针对学习式 RAW 到 RGB 模型的手机部署评测，比较基于 Fujifilm UltraISP 训练的参赛方案，并在骁龙 8 Elite Gen 5 与天玑 9500 GPU 上测量运行时间；记录模型设计及赛题特定的画质、延迟评测协议。
+  note: 论文链接的 MAI 格式转换研讨会仓库属于工具资料，不能据此认定报告中的 ISP 模型已发布。
+ILLRAW:
+  title: ILLRAW：光照感知 RAW 目标检测
+  tldr: 针对 RAW 到 sRGB 转换可能丢失检测所需线性传感器信息的问题，以轻量输入适配器直接学习 RAW 特征；通过光照注意力融合光照掩码与 Bayer 通道敏感嵌入，并在 AODRaw、LOD 和 PascalRAW
+    上评测不同曝光条件。

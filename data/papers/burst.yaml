@@ -1,3 +1,19 @@
+- name: RAWPrism
+  title: 'RAWPrism: A Three-Task Dataset and a Unified Model for RAW-Domain Image Fusion'
+  venue: arXiv
+  year: 2026
+  paper: https://arxiv.org/abs/2611.34359
+  status: weights
+  tldr: To unify exposure, focus and infrared-visible fusion before ISP rendering, combines CFA-aware representations,
+    task-conditioned source gating and a shared backbone; contributes captured multi-exposure/multi-focus pairs
+    and reconstructed visible-RAW infrared pairs with task-specific evaluation protocols.
+  code: https://github.com/TianYi-Hu-AIer/rawprism-code
+  weights:
+  - label: Final checkpoint components (GitHub release)
+    url: https://github.com/TianYi-Hu-AIer/rawprism-code/releases/tag/v1.0-weights
+  framework: PyTorch
+  note: Assemble the final checkpoint from v10_best.pt and ivif_branch_delta.pt using the supplied script. IVIF
+    reference-rendering differences can affect reproduced scores.
 - name: DRIFT
   title: 'DRIFT: Deep Restoration, ISP Fusion, and Tone-mapping'
   venue: CVPRW (NTIRE)
@@ -44,14 +60,19 @@
     RAW degradations and trains LSFNet for alignment-aware fusion; jointly handles motion blur, noise and color distortion.
 - name: BRACE
   title: 'Bricker to BRACE: A Bracket Exposure RAW Dataset and Restoration Model for Flicker-Banding'
-  venue: arXiv
+  venue: NeurIPS
   year: 2026
   paper: https://arxiv.org/abs/2606.29845
   code: https://github.com/ZZH-qwq/BRACE
-  status: coming-soon
-  tldr: To remove exposure-dependent flicker bands, fuses bracketed RAW with a frequency-aware prior and multiscale spatial
-    cross-attention; contributes synthetic/real Bricker captures and a stripe-frequency consistency metric.
-  note: Model and data downloads in the README are still TODO.
+  status: weights
+  tldr: To remove exposure-dependent flicker bands, fuses bracketed RAW with a frequency-aware prior and multiscale
+    spatial cross-attention; contributes synthetic/real Bricker captures and a stripe-frequency consistency metric.
+  note: Code, model checkpoints and Bricker data released. Released data differs from the paper version; reproduced
+    scores may vary.
+  weights:
+  - label: Bricker-Syn / Bricker-Real models (Hugging Face)
+    url: https://huggingface.co/ZZH-qwq/BRACE/tree/main
+  framework: PyTorch
 - name: BurstGP
   title: 'BurstGP: Enhancing Raw Burst Image Super Resolution with Generative Priors'
   venue: arXiv

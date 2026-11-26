@@ -158,7 +158,7 @@ def readme(d) -> str:
          'Two challenge implementations are nested under their reports and are not counted as separate publications.', '',
          f"Code and weight totals include explicitly labeled third-party implementations; the weights index includes {s['third_party_weights']} such publication(s).", '',
          f"**Literature update: {cfg.get('literature_updated', cfg['checked'])}.** The full code/weight audit date remains "
-         f"{cfg['checked']}; see [sources and update notes](guide/literature-update-2026-10-28.md) for newly checked entries.", '',
+         f"{cfg['checked']}; see [sources and update notes]({cfg['literature_log']}) for newly checked entries.", '',
          f"**Summary revision: {cfg['summary_updated']}; classification audit: {cfg['taxonomy_updated']}.** "
          'See the [classification rules and full audit](guide/classification-2026-11-05.md) and '
          '[summary revision notes](guide/summary-revision-2026-11-05.md).', '',
@@ -251,8 +251,9 @@ def weights_md(d) -> str:
     cfg, s = d['config'], stats(d)
     L = [GENERATED, '', '# Pretrained Weights Index', '', '[English](WEIGHTS.md) · [简体中文](WEIGHTS.zh-CN.md)', '',
          f"All {s['weights']} papers in [{cfg['title']}](README.md) that release pretrained weights, grouped by topic. "
-         f"Links are copied from each repository README (checked {cfg['checked']}); \"in repo\" means the checkpoint is "
-         f"committed to the repository. Explicitly labeled third-party weights are included ({s['third_party_weights']} publication(s)).", '']
+         f"Links are copied from each repository README (last full audit: {cfg['checked']}); \"in repo\" means the checkpoint is "
+         f"committed to the repository. Explicitly labeled third-party weights are included ({s['third_party_weights']} publication(s)). "
+         f"See [update notes]({cfg['literature_log']}) for newly checked releases.", '']
     for c in d['categories']:
         ps = [p for p in sort_papers(d['papers'][c['id']]) if has_weights(p)]
         if not ps:

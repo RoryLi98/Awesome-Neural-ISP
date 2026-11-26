@@ -59,7 +59,7 @@ class ResearchChecks(unittest.TestCase):
                     'Single-Frame HDR ISP':'burst','Raw/sRGB HDR Video':'video',
                     'JDD Burst Fine-tune':'demosaic','PyNET-QxQ':'demosaic',
                     'DNF':'lowlight','CtrlISP':'lowlight','DRIFT':'burst',
-                    'POS-ISP':'task','ReconfigISP':'tuning','MW-ISPNet':None}
+                    'POS-ISP':'task','ReconfigISP':'tuning','LC-ISP':'e2e','MW-ISPNet':None}
         for name,cid in expected.items():
             with self.subTest(name=name):
                 self.assertEqual(self.by_name.get(name,(None,))[0], cid)
@@ -106,6 +106,40 @@ class ResearchChecks(unittest.TestCase):
         d = copy.deepcopy(self.d)
         d['research']['NILUT']['evidence'].pop('implicit')
         self.assertTrue(any('implicit needs source evidence' in e for e in isp_data.validate(d)))
+
+    def test_catalog_rejects_untraceable_dates_and_types(self):
+        d = copy.deepcopy(self.d)
+        d['catalog']['LC-ISP']['first_published'] = '2026-02-30'
+        d['catalog']['LC-ISP'].pop('added_source')
+        d['catalog']['LC-ISP']['types'] = ['nonexistent-type']
+        errors = isp_data.validate(d)
+        self.assertTrue(any('first_published needs a valid' in e for e in errors))
+        self.assertTrue(any('added needs a source URL' in e for e in errors))
+        self.assertTrue(any('unknown types value' in e for e in errors))
+
+    def test_tasks_and_collections_stay_separate(self):
+        d = copy.deepcopy(self.d)
+        d['navigation'][0]['topics'].append('mobile')
+        self.assertTrue(any('Task navigation must not mix' in e for e in isp_data.validate(d)))
+
+    def test_catalog_dates_and_types_survive_bilingual_export(self):
+        import json
+        from site_build import site
+        payloads = []
+        for data, lang in [(self.d, 'en'), (self.zh, 'zh-CN')]:
+            html = site(data, lang)
+            payload = json.loads(re.search(r'<script id="library-data" type="application/json">(.*?)</script>', html, re.S)[1])
+            lc = next(p for p in payload['papers'] if p['n'] == 'LC-ISP')
+            self.assertEqual(lc['c'], 'e2e')
+            self.assertIn('dataset', lc['types'])
+            self.assertEqual(lc['published'], '2026-11-14')
+            self.assertEqual(lc['added'], '2026-11-26')
+            self.assertTrue(lc['bib'] and lc['bibSource'])
+            payloads.append(payload)
+        for en, zh in zip(payloads[0]['papers'], payloads[1]['papers']):
+            self.assertEqual(en['id'], zh['id'])
+            for key in ('published', 'added', 'updated', 'types', 'subtopics', 'bib'):
+                self.assertEqual(en[key], zh[key])
 
     def test_third_party_weights_keep_their_provenance(self):
         p = self.by_name['Residual JDSR'][1]

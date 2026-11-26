@@ -231,3 +231,28 @@
   size: 1,211 samples (636 stereo clips, mostly 90 fps; 575 stereo stills)
   url: https://huggingface.co/datasets/lulinxuan/VR180
   use: Camera-native RAW source for stereo / immersive video processing and coding (CC BY-NC 4.0)
+- name: Bricker
+  year: 2026
+  source: Bricker to BRACE
+  task: burst
+  capture: Five-frame bracketed RAW sequences with ground truth; synthetic and real flicker-banding
+  size: 'Synthetic: 1,000 train / 100 test; real: 250 train / 40 test'
+  url: https://huggingface.co/datasets/ZZH-qwq/Bricker
+  use: Multi-exposure RAW flicker-banding removal; released data differs from the paper version
+- name: LC-ISP
+  year: 2026
+  source: LC-ISP Benchmark
+  task: e2e
+  capture: 'Aligned live/capture streams: RAW, ProRAW, preview and reference images'
+  size: 48,546 training / 5,400 validation samples (revised public split)
+  url: https://github.com/CVL-UESTC/LC-ISP#dataset
+  use: RAW-to-sRGB and intermediate supervision; author-listed Baidu download, code j4g6
+- name: RAWPrism
+  year: 2026
+  source: RAWPrism
+  task: burst
+  capture: Captured multi-exposure/multi-focus RAW; FMB-derived infrared pairs with ReRAW-reconstructed visible
+    RAW
+  size: 422 multi-exposure scenes; 150 multi-focus pairs; 1,500 infrared-visible samples
+  url: https://github.com/TianYi-Hu-AIer/rawprism-code#data
+  use: Unified RAW fusion; author-listed Baidu download, code zdpb; respect FMB attribution and rendering protocols

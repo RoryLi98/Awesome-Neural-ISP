@@ -55,6 +55,8 @@ def load():
         navigation=_load(DATA / 'navigation.yaml'),
         facets=_load(DATA / 'facets.yaml'),
         research=_load(DATA / 'research.yaml'),
+        catalog=_load(DATA / 'catalog.yaml'),
+        taxonomy=_load(DATA / 'taxonomy.yaml'),
     )
 
 
@@ -112,6 +114,12 @@ def validate(d) -> list[str]:
     for group in d['navigation']:
         if set(group.get('label', {})) != {'en', 'zh-CN'} or any(not v.strip() for v in group['label'].values()):
             errs.append('Navigation groups need labels in both languages')
+        if group.get('kind') not in ('tasks', 'collections', 'reference'):
+            errs.append('Navigation groups need a tasks, collections or reference kind')
+        if group.get('kind') == 'collections' and any(t not in collection_ids for t in group['topics']):
+            errs.append('Collection navigation must contain only cross-task collections')
+        if group.get('kind') == 'tasks' and any(t in collection_ids or t == 'report' for t in group['topics']):
+            errs.append('Task navigation must not mix collections or general reports')
     files = sorted(p.stem for p in (DATA / 'papers').glob('*.yaml'))
     for extra in set(files) - set(ids):
         errs.append(f'data/papers/{extra}.yaml is not listed in data/categories.yaml')
@@ -164,6 +172,36 @@ def validate(d) -> list[str]:
                 errs.append(f'{where}: name duplicates {seen[name]}')
             seen[name] = where
     names = {p['name'] for _, p in all_papers(d)}
+    for field in ('types', 'subtopics'):
+        for value, labels in d['taxonomy'][field].items():
+            if set(labels) != {'en', 'zh-CN'} or any(not isinstance(v, str) or not v.strip() for v in labels.values()):
+                errs.append(f'Taxonomy {field}/{value} needs labels in both languages')
+    for name, meta in d['catalog'].items():
+        if name not in names:
+            errs.append(f'Catalog metadata has no publication: {name}')
+        for field in ('first_published', 'added', 'resources_updated'):
+            if meta.get(field):
+                try:
+                    date = _dt.date.fromisoformat(str(meta[field]))
+                    if str(date) != str(meta[field]) or date > _dt.date.today():
+                        raise ValueError
+                except (ValueError, TypeError):
+                    errs.append(f'{name}: {field} needs a valid non-future ISO date')
+        for field, source in [('first_published', 'date_source'), ('added', 'added_source'),
+                              ('resources_updated', 'resources_source')]:
+            if meta.get(field) and not URL.match(str(meta.get(source, ''))):
+                errs.append(f'{name}: {field} needs a source URL')
+        for field in ('types', 'subtopics'):
+            values = meta.get(field, [])
+            if not isinstance(values, list) or len(set(values)) != len(values):
+                errs.append(f'{name}: {field} must be a list without duplicates')
+                continue
+            for value in values:
+                if value not in d['taxonomy'][field]:
+                    errs.append(f'{name}: unknown {field} value {value}')
+            if values and (not meta.get('classification_evidence') or
+                           not URL.match(str(meta.get('classification_source', '')))):
+                errs.append(f'{name}: classification needs source evidence')
     collection_ids = {c['id'] for c in d['collections']}
     datasets = {ds['name'] for ds in d['datasets']}
     for name, meta in d['research'].items():

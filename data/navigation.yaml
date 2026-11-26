@@ -1,20 +1,36 @@
 - id: pipeline
+  kind: tasks
   label:
-    en: Full ISP & controllable imaging
-    zh-CN: 完整 ISP 与可控成像
-  topics: [e2e, controllable]
+    en: Full imaging pipeline
+    zh-CN: 完整成像管线
+  topics: [e2e]
 - id: restoration
+  kind: tasks
   label:
     en: Restoration & multi-frame imaging
     zh-CN: 图像复原与多帧成像
   topics: [lowlight, denoise, demosaic, restoration, super-resolution, burst, video]
 - id: representation
+  kind: tasks
   label:
     en: Color & RAW representation
     zh-CN: 色彩处理与 RAW 表示
   topics: [white-balance, color, inverse, compression]
 - id: systems
+  kind: tasks
   label:
     en: Vision tasks & system optimization
     zh-CN: 视觉任务与系统优化
-  topics: [task, tuning, mobile, report]
+  topics: [task, tuning]
+- id: collections
+  kind: collections
+  label:
+    en: Cross-task collections
+    zh-CN: 跨任务专题
+  topics: [controllable, mobile]
+- id: reference
+  kind: reference
+  label:
+    en: Surveys & general evaluation
+    zh-CN: 综述与综合评测
+  topics: [report]
